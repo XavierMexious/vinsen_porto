@@ -19,7 +19,8 @@
     "name": "Vinsensius Adrian Wijaya",
     "tagline": "LAN, Windows Server, helpdesk, and 12 internal apps at an automotive plant. A two-person IT team, and I cover most of the fieldwork.",
     "ctaProjects": "View Projects",
-    "ctaContact": "Get in Touch"
+    "ctaContact": "Get in Touch",
+    "tspin": { "single": "T-SPIN SINGLE", "double": "T-SPIN DOUBLE", "triple": "T-SPIN TRIPLE" }
   },
   "about": {
     "title": "About Me",

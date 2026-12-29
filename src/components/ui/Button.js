@@ -1,9 +1,8 @@
 import { cx } from "@/utils/cx";
 
 const VARIANTS = {
-  primary: "bg-indigo-600 text-white hover:bg-indigo-500",
-  outline:
-    "border border-slate-600 text-slate-200 hover:border-slate-400 hover:text-white",
+  primary: "border-accent bg-accent text-accent-ink hover:bg-focus hover:border-focus",
+  outline: "border-rule bg-paper text-ink hover:border-accent hover:text-accent",
 };
 
 export default function Button({ href, variant = "primary", external = false, className, children }) {
@@ -11,7 +10,9 @@ export default function Button({ href, variant = "primary", external = false, cl
     <a
       href={href}
       className={cx(
-        "rounded-md px-5 py-2.5 text-sm font-medium transition",
+        "inline-block whitespace-nowrap border px-5 py-2.5 text-sm font-semibold uppercase tracking-wider",
+        "shadow-block transition-[transform,box-shadow,background-color,border-color,color] duration-150 ease-out",
+        "active:translate-x-0.5 active:translate-y-0.5 active:shadow-none",
         VARIANTS[variant],
         className
       )}

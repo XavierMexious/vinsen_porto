@@ -19,7 +19,8 @@
     "name": "Vinsensius Adrian Wijaya",
     "tagline": "Jaringan LAN, Windows Server, helpdesk, dan 12 aplikasi internal di pabrik otomotif. Tim IT berdua, saya yang paling banyak turun ke lapangan.",
     "ctaProjects": "Lihat Proyek",
-    "ctaContact": "Hubungi Saya"
+    "ctaContact": "Hubungi Saya",
+    "tspin": { "single": "T-SPIN SINGLE", "double": "T-SPIN DOUBLE", "triple": "T-SPIN TRIPLE" }
   },
   "about": {
     "title": "Tentang Saya",

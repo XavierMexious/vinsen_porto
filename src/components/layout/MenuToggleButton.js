@@ -7,7 +7,7 @@ export default function MenuToggleButton({ open, label, onClick }) {
   return (
     <button
       type="button"
-      className="rounded-md border border-slate-300 p-1.5 text-slate-600 md:hidden"
+      className="border border-rule p-1.5 text-ink-2 lg:hidden"
       aria-label={label}
       aria-expanded={open}
       onClick={onClick}

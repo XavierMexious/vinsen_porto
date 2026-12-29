@@ -5,7 +5,7 @@ export function LinkCard({ href, children }) {
   return (
     <Link
       href={href}
-      className="group flex flex-col overflow-hidden rounded-xl border border-slate-200 bg-white transition hover:border-indigo-300 hover:shadow-md"
+      className="group flex flex-col overflow-hidden border border-rule bg-paper-2 shadow-block transition-[transform,box-shadow] duration-150 ease-out hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-block-hover"
     >
       {children}
     </Link>
@@ -21,12 +21,12 @@ export function CardCover({ src, alt, heightClass, fallback = null }) {
 }
 
 export function CardBody({ children }) {
-  return <div className="flex flex-1 flex-col p-5">{children}</div>;
+  return <div className="flex flex-1 flex-col border-t border-rule p-5">{children}</div>;
 }
 
 export function CardCta({ children }) {
   return (
-    <span className="mt-4 text-sm font-medium text-indigo-600 group-hover:underline">
+    <span className="mt-4 text-sm font-semibold text-accent underline-offset-4 group-hover:underline">
       {children}
     </span>
   );

@@ -13,7 +13,7 @@ export default function Contact() {
 
   return (
     <PageSection id="contact" tone="dark" title={c.title} intro={c.intro}>
-      <dl className="divide-y divide-slate-800 border-y border-slate-800">
+      <dl className="divide-y divide-rule border-y border-rule">
         {rows.map((row) => (
           <ContactRow key={row.label} row={row} />
         ))}

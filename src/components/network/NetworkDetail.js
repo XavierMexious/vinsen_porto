@@ -34,13 +34,13 @@ export default function NetworkDetail({ slug }) {
       <header className="mt-6">
         {item.image ? (
           // eslint-disable-next-line @next/next/no-img-element
-          <img src={item.image} alt={item.name} className="mb-6 w-full rounded-lg object-cover" />
+          <img src={item.image} alt={item.name} className="mb-6 w-full border border-rule object-cover" />
         ) : null}
-        <h1 className="text-3xl font-bold tracking-tight text-slate-900">{item.name}</h1>
+        <h1 className="break-words font-display text-lg leading-relaxed text-ink [overflow-wrap:anywhere] sm:text-2xl sm:leading-relaxed">{item.name}</h1>
       </header>
 
       <DetailSection title={ui.summary}>
-        <p className="text-slate-600">{item.summary}</p>
+        <p className="text-ink-2">{item.summary}</p>
       </DetailSection>
 
       <DetailSection title={ui.details}>
@@ -57,7 +57,7 @@ export default function NetworkDetail({ slug }) {
         </DetailSection>
       )}
 
-      <div className="mt-12 border-t border-slate-200 pt-6">
+      <div className="mt-12 border-t border-rule pt-6">
         <BackLink href={BACK_HREF} label={ui.back} />
       </div>
     </Container>

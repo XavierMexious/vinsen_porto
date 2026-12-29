@@ -2,16 +2,16 @@
 // maupun berkelompok [{title, desc, items: [{src, caption}]}].
 function GalleryFigure({ src, caption, placeholder }) {
   return (
-    <figure className="overflow-hidden rounded-lg border border-slate-200">
+    <figure className="overflow-hidden border border-rule bg-paper-2">
       {src ? (
         // eslint-disable-next-line @next/next/no-img-element
         <img src={src} alt={caption} className="w-full object-cover" />
       ) : (
-        <div className="flex h-40 items-center justify-center bg-slate-100 text-sm text-slate-400">
+        <div className="flex h-40 items-center justify-center bg-paper-3 text-sm text-muted">
           {placeholder}
         </div>
       )}
-      <figcaption className="px-3 py-2 text-xs leading-relaxed text-slate-500">
+      <figcaption className="px-3 py-2 text-xs leading-relaxed text-muted">
         {caption}
       </figcaption>
     </figure>
@@ -31,8 +31,8 @@ export function GalleryGrid({ items, placeholder }) {
 function GalleryGroup({ group, placeholder }) {
   return (
     <div>
-      <h3 className="font-semibold text-slate-900">{group.title}</h3>
-      {group.desc && <p className="mt-1 text-sm text-slate-600">{group.desc}</p>}
+      <h3 className="font-semibold text-ink">{group.title}</h3>
+      {group.desc && <p className="mt-1 text-sm text-ink-2">{group.desc}</p>}
       <div className="mt-3">
         <GalleryGrid items={group.items} placeholder={placeholder} />
       </div>

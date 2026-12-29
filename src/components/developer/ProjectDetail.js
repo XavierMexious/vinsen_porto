@@ -36,17 +36,17 @@ export default function ProjectDetail({ slug }) {
       <BackLink href={BACK_HREF} label={ui.back} />
 
       <header className="mt-6">
-        <h1 className="text-3xl font-bold tracking-tight text-slate-900">{project.name}</h1>
-        <p className="mt-2 text-slate-500">{project.tagline}</p>
+        <h1 className="break-words font-display text-lg leading-relaxed text-ink [overflow-wrap:anywhere] sm:text-2xl sm:leading-relaxed">{project.name}</h1>
+        <p className="mt-2 text-muted">{project.tagline}</p>
         <TagList items={project.stack} className="mt-4" />
       </header>
 
       <DetailSection title={ui.summary}>
-        <p className="text-slate-600">{d.summary}</p>
+        <p className="text-ink-2">{d.summary}</p>
       </DetailSection>
 
       <DetailSection title={ui.role}>
-        <p className="text-slate-600">{d.role}</p>
+        <p className="text-ink-2">{d.role}</p>
       </DetailSection>
 
       <DetailSection title={ui.how}>
@@ -73,7 +73,7 @@ export default function ProjectDetail({ slug }) {
         </DetailSection>
       )}
 
-      <div className="mt-12 border-t border-slate-200 pt-6">
+      <div className="mt-12 border-t border-rule pt-6">
         <BackLink href={BACK_HREF} label={ui.back} />
       </div>
     </Container>

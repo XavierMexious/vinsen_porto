@@ -3,19 +3,29 @@
 import { useLang } from "@/providers/LanguageProvider";
 import { LinkCard, CardCover, CardBody, CardCta } from "@/components/ui/LinkCard";
 import TagList from "@/components/ui/TagList";
+import Tetromino, { SHAPE_NAMES } from "@/components/ui/Tetromino";
+
+// Bentuk tetromino ditentukan dari nama proyek, jadi tiap kartu punya potongan sendiri.
+function shapeFor(name) {
+  const hash = [...name].reduce((h, ch) => (h * 31 + ch.charCodeAt(0)) >>> 0, 36);
+  return SHAPE_NAMES[hash % SHAPE_NAMES.length];
+}
 
 function CoverFallback({ name }) {
   return (
-    <div className="flex h-44 w-full items-center justify-center bg-gradient-to-br from-indigo-500 to-slate-800 text-2xl font-bold text-white">
-      {name}
+    <div className="flex h-44 w-full items-center justify-between gap-4 bg-paper-3 p-6">
+      <span className="min-w-0 break-words font-display text-sm leading-relaxed text-ink [overflow-wrap:anywhere]">
+        {name}
+      </span>
+      <Tetromino shape={shapeFor(name)} size={22} />
     </div>
   );
 }
 
 function LabeledText({ label, text }) {
   return (
-    <p className="line-clamp-3 text-slate-600">
-      <span className="font-medium text-slate-900">{label}:</span> {text}
+    <p className="line-clamp-3 text-ink-2">
+      <span className="font-medium text-ink">{label}:</span> {text}
     </p>
   );
 }
@@ -33,8 +43,8 @@ export default function ProjectCard({ project }) {
         fallback={<CoverFallback name={project.name} />}
       />
       <CardBody>
-        <h3 className="font-semibold text-slate-900">{project.name}</h3>
-        <p className="mt-1 text-sm text-slate-500">{project.tagline}</p>
+        <h3 className="font-semibold text-ink">{project.name}</h3>
+        <p className="mt-1 text-sm text-muted">{project.tagline}</p>
 
         <div className="mt-4 space-y-2 text-sm">
           <LabeledText label={ui.problem} text={project.problem} />

@@ -8,7 +8,7 @@ export default function LangToggle() {
   const { lang, setLang } = useLang();
 
   return (
-    <div className="flex overflow-hidden rounded-md border border-slate-300 text-xs font-medium">
+    <div className="flex overflow-hidden border border-rule text-xs font-semibold">
       {LANGS.map((code) => (
         <button
           key={code}
@@ -17,8 +17,8 @@ export default function LangToggle() {
           className={cx(
             "px-2 py-1 transition",
             lang === code
-              ? "bg-indigo-600 text-white"
-              : "bg-white text-slate-600 hover:bg-slate-50"
+              ? "bg-accent text-accent-ink"
+              : "bg-paper text-ink-2 hover:bg-paper-2"
           )}
         >
           {code.toUpperCase()}

@@ -10,7 +10,7 @@ export default function Experience() {
 
   return (
     <PageSection id="experience" title={e.title}>
-      <ol className="border-l border-slate-200">
+      <ol className="border-l border-rule">
         {e.items.map((item, i) => (
           <TimelineItem key={i} item={item} />
         ))}

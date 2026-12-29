@@ -1,15 +1,42 @@
+@import "../styles/tokens.css";
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 html {
   scroll-behavior: smooth;
+  overflow-x: clip;
 }
 
 body {
-  @apply bg-white text-slate-700 antialiased;
+  @apply bg-paper font-body text-ink-2 antialiased;
+  overflow-x: clip;
 }
 
 section[id] {
   scroll-margin-top: 5rem;
+}
+
+/* Focus must appear instantly: no transition on outline. */
+:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 3px;
+}
+
+::selection {
+  background: var(--color-accent);
+  color: var(--color-accent-ink);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
 }

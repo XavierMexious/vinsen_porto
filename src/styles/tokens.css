@@ -1,0 +1,45 @@
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4
+ * route: custom (tuned) · genre: playful (retro-game) · structure: title-screen + flat panels · nav: N7 · footer: Ft2
+ * theme: custom · vibe: "pixel art, Tetris, night-arcade, simple" · paper: oklch(17% 0.025 270) · accent: oklch(82% 0.13 205)
+ * display: Press Start 2P (headings only) · body: Geist · axes: dark / pixel-display / cool
+ * studied: no · context: explicit · contrast: pass (40-41) · nav/footer: pass (42-45) · tokens: pass (48) · mobile: pass (34, 49, 50-57)
+ */
+:root {
+  /* paper + ink: tinted toward the tetris-night blue-violet (hue 270) */
+  --color-paper:     oklch(17% 0.025 270);
+  --color-paper-2:   oklch(21% 0.030 270);
+  --color-paper-3:   oklch(26% 0.035 270);
+  --color-ink:       oklch(94% 0.012 270);
+  --color-ink-2:     oklch(80% 0.014 270);
+  --color-muted:     oklch(68% 0.020 270);
+  --color-rule:      oklch(36% 0.035 270);
+
+  /* one accent: the I-piece cyan. Used for links, buttons, focus. */
+  --color-accent:     oklch(82% 0.13 205);
+  --color-accent-ink: oklch(18% 0.030 270);
+  --color-focus:      oklch(88% 0.17 205);
+
+  /* tetromino hues: decoration inside <Tetromino> only, never UI colour */
+  --block-i: oklch(82% 0.13 205);
+  --block-o: oklch(88% 0.15 95);
+  --block-t: oklch(68% 0.17 310);
+  --block-s: oklch(78% 0.17 150);
+  --block-z: oklch(66% 0.19 25);
+  --block-j: oklch(62% 0.17 260);
+  --block-l: oklch(76% 0.15 60);
+
+  /* type: change --font-display to --font-body to drop the pixel heading font */
+  --font-display: var(--font-display-face), "Courier New", monospace;
+  --font-body:    var(--font-body-face), ui-sans-serif, sans-serif;
+
+  --space-3xs: 0.25rem;  --space-2xs: 0.5rem;  --space-xs: 0.75rem;
+  --space-sm:  1rem;     --space-md:  1.5rem;  --space-lg: 2rem;
+  --space-xl:  3rem;     --space-2xl: 4.5rem;  --space-3xl: 7rem;
+
+  --rule-width: 2px;
+  --shadow-block: 4px 4px 0 0 var(--color-rule);
+  --shadow-block-hover: 6px 6px 0 0 var(--color-rule);
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-short: 140ms;
+}

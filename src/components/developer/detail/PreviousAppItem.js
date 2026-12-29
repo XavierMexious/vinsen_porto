@@ -8,9 +8,9 @@ export default function PreviousAppItem({ app, ui }) {
   const hasGallery = app.gallery && app.gallery.length > 0;
 
   return (
-    <li className="rounded-lg border border-slate-200 p-4">
-      <p className="font-mono text-sm font-medium text-slate-900">{app.name}</p>
-      <p className="mt-1 text-sm text-slate-600">{app.desc}</p>
+    <li className="border border-rule p-4">
+      <p className="font-mono text-sm font-medium text-ink">{app.name}</p>
+      <p className="mt-1 text-sm text-ink-2">{app.desc}</p>
 
       {hasGallery && (
         <>
@@ -18,7 +18,7 @@ export default function PreviousAppItem({ app, ui }) {
             type="button"
             onClick={() => setOpen((v) => !v)}
             aria-expanded={open}
-            className="mt-3 inline-flex items-center gap-1.5 rounded-md border border-indigo-200 bg-indigo-50 px-3 py-1.5 text-xs font-medium text-indigo-700 transition hover:bg-indigo-100"
+            className="mt-3 inline-flex items-center gap-1.5 whitespace-nowrap border border-accent bg-paper-3 px-3 py-1.5 text-xs font-semibold text-accent transition-colors hover:bg-paper-2"
           >
             {open ? ui.previousHidePhotos : ui.previousShowPhotos}
           </button>

@@ -11,14 +11,14 @@ export default function About() {
 
   return (
     <PageSection id="about" title={a.title}>
-      <div className="grid gap-10 md:grid-cols-[220px_1fr]">
+      <div className="grid gap-10 md:grid-cols-[220px_minmax(0,1fr)]">
         <div className="mx-auto w-full max-w-[220px]">
           <ProfileImage src={a.photo} name={t.meta.name} initials={t.meta.initials} />
         </div>
 
         <div>
-          <p className="text-slate-600">{a.p1}</p>
-          <p className="mt-4 text-slate-600">{a.p2}</p>
+          <p className="max-w-prose text-ink-2">{a.p1}</p>
+          <p className="mt-4 max-w-prose text-ink-2">{a.p2}</p>
 
           <dl className="mt-8 grid gap-4 sm:grid-cols-2">
             {a.facts.map((f) => (

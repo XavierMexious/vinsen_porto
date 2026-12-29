@@ -20,18 +20,19 @@ export default function Header() {
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-slate-200 bg-white/90 backdrop-blur">
-      <Container className="flex items-center justify-between py-3">
-        <a href="/#top" className="font-semibold tracking-tight text-slate-900">
-          {t.meta.name}
+    <header className="sticky top-0 z-50 border-b-2 border-rule bg-paper">
+      <Container className="flex items-center justify-between gap-6 py-3">
+        <a href="/#top" className="shrink-0 font-display text-[0.65rem] leading-none text-ink sm:text-xs">
+          <span className="sm:hidden">{t.meta.initials}</span>
+          <span className="hidden sm:inline">{t.meta.name}</span>
         </a>
 
-        <nav className="hidden items-center gap-6 md:flex">
+        <nav className="hidden items-center gap-5 lg:flex">
           {LINKS.map((l) => (
             <a
               key={l.href}
               href={l.href}
-              className="text-sm text-slate-600 transition hover:text-indigo-600"
+              className="whitespace-nowrap text-xs font-semibold uppercase tracking-wider text-ink-2 transition-colors hover:text-accent"
             >
               {t.nav[l.key]}
             </a>
@@ -49,14 +50,14 @@ export default function Header() {
       </Container>
 
       {open && (
-        <nav className="border-t border-slate-200 bg-white md:hidden">
+        <nav className="border-t border-rule bg-paper lg:hidden">
           <Container className="flex flex-col py-2">
             {LINKS.map((l) => (
               <a
                 key={l.href}
                 href={l.href}
                 onClick={() => setOpen(false)}
-                className="py-2 text-sm text-slate-600 hover:text-indigo-600"
+                className="py-2 text-sm font-semibold uppercase tracking-wider text-ink-2 hover:text-accent"
               >
                 {t.nav[l.key]}
               </a>

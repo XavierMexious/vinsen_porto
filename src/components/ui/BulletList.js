@@ -4,7 +4,7 @@ export default function BulletList({ items, small = false, className }) {
   return (
     <ul
       className={cx(
-        "list-disc space-y-1.5 pl-5 text-slate-600",
+        "list-disc space-y-1.5 pl-5 text-ink-2 marker:text-accent",
         small && "text-sm",
         className
       )}
