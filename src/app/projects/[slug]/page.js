@@ -1,20 +1,19 @@
-import Header from "@/components/Header";
-import Footer from "@/components/Footer";
-import ProjectDetail from "@/components/ProjectDetail";
-import id from "@/dictionaries/id.json";
+import PageShell from "@/components/layout/PageShell";
+import ProjectDetail from "@/components/developer/ProjectDetail";
+import { findBySlug, devProjects, siteName } from "@/services/content";
 
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return id.projectsDev.items.map((p) => ({ slug: p.slug }));
+  return devProjects.map((p) => ({ slug: p.slug }));
 }
 
 export async function generateMetadata({ params }) {
   const { slug } = await params;
-  const project = id.projectsDev.items.find((p) => p.slug === slug);
+  const project = findBySlug(devProjects, slug);
   if (!project) return { title: "Proyek" };
   return {
-    title: `${project.name} — Vinsensius Adrian Wijaya`,
+    title: `${project.name} — ${siteName}`,
     description: project.tagline,
   };
 }
@@ -22,12 +21,8 @@ export async function generateMetadata({ params }) {
 export default async function ProjectPage({ params }) {
   const { slug } = await params;
   return (
-    <>
-      <Header />
-      <main>
-        <ProjectDetail slug={slug} />
-      </main>
-      <Footer />
-    </>
+    <PageShell>
+      <ProjectDetail slug={slug} />
+    </PageShell>
   );
 }

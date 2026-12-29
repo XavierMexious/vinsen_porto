@@ -1,22 +1,17 @@
 "use client";
 
 import { createContext, useContext, useEffect, useState } from "react";
-import id from "@/dictionaries/id.json";
-import en from "@/dictionaries/en.json";
-
-const dictionaries = { id, en };
+import { DEFAULT_LANG, getDictionary, isLang } from "@/services/content";
 
 const LanguageContext = createContext(null);
 
 export function LanguageProvider({ children }) {
-  const [lang, setLangState] = useState("id");
+  const [lang, setLangState] = useState(DEFAULT_LANG);
 
   useEffect(() => {
     try {
       const saved = localStorage.getItem("lang");
-      if (saved === "id" || saved === "en") {
-        setLangState(saved);
-      }
+      if (isLang(saved)) setLangState(saved);
     } catch (e) {
       // localStorage not available; keep default
     }
@@ -31,17 +26,9 @@ export function LanguageProvider({ children }) {
     }
   }
 
-  const value = {
-    lang,
-    setLang,
-    t: dictionaries[lang] || dictionaries.id,
-  };
+  const value = { lang, setLang, t: getDictionary(lang) };
 
-  return (
-    <LanguageContext.Provider value={value}>
-      {children}
-    </LanguageContext.Provider>
-  );
+  return <LanguageContext.Provider value={value}>{children}</LanguageContext.Provider>;
 }
 
 export function useLang() {

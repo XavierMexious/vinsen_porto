@@ -1,5 +1,5 @@
 import "./globals.css";
-import { LanguageProvider } from "@/components/LanguageProvider";
+import { LanguageProvider } from "@/providers/LanguageProvider";
 
 export const metadata = {
   title: "Vinsensius Adrian Wijaya — IT Developer & Network Engineer",

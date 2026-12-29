@@ -1,27 +1,22 @@
-import Header from "@/components/Header";
-import Hero from "@/components/Hero";
-import About from "@/components/About";
-import Skills from "@/components/Skills";
-import Experience from "@/components/Experience";
-import ProjectsDev from "@/components/ProjectsDev";
-import ProjectsNetwork from "@/components/ProjectsNetwork";
-import Contact from "@/components/Contact";
-import Footer from "@/components/Footer";
+import PageShell from "@/components/layout/PageShell";
+import Hero from "@/components/home/Hero";
+import About from "@/components/home/About";
+import Skills from "@/components/home/Skills";
+import Experience from "@/components/home/Experience";
+import ProjectsDev from "@/components/developer/ProjectsDev";
+import ProjectsNetwork from "@/components/network/ProjectsNetwork";
+import Contact from "@/components/home/Contact";
 
 export default function Home() {
   return (
-    <>
-      <Header />
-      <main>
-        <Hero />
-        <About />
-        <Skills />
-        <Experience />
-        <ProjectsNetwork />
-        <ProjectsDev />
-        <Contact />
-      </main>
-      <Footer />
-    </>
+    <PageShell>
+      <Hero />
+      <About />
+      <Skills />
+      <Experience />
+      <ProjectsNetwork />
+      <ProjectsDev />
+      <Contact />
+    </PageShell>
   );
 }
