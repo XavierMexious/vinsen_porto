@@ -1,0 +1,847 @@
+{
+  "meta": {
+    "name": "Vinsensius Adrian Wijaya",
+    "nick": "Xavier",
+    "initials": "VA"
+  },
+  "nav": {
+    "about": "About",
+    "skills": "Skills",
+    "experience": "Experience",
+    "projectsDev": "App Projects",
+    "projectsNetwork": "Network Projects",
+    "contact": "Contact",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+  "hero": {
+    "kicker": "Network Technician, IT Support & Developer",
+    "name": "Vinsensius Adrian Wijaya",
+    "tagline": "LAN, Windows Server, helpdesk, and 12 internal apps at an automotive plant. A two-person IT team, and I cover most of the fieldwork.",
+    "ctaProjects": "View Projects",
+    "ctaContact": "Get in Touch"
+  },
+  "about": {
+    "title": "About Me",
+    "photo": "/images/profile/photo.jpg",
+    "p1": "Informatics Engineering graduate from Universitas Esa Unggul (GPA 3.90), BNSP-certified Intermediate Computer Network Technician. At PT Indomatsumoto (an automotive-components plant in Bekasi) I'm in a two-person IT team and cover most of the fieldwork.",
+    "p2": "I maintain the LAN, Windows Server, and helpdesk, and build internal apps (Laravel + React Native). I like to take a problem from root cause to fix.",
+    "facts": [
+      { "label": "Location", "value": "East Jakarta, Indonesia" },
+      { "label": "Education", "value": "B.Sc. Informatics Engineering, Universitas Esa Unggul" },
+      { "label": "GPA", "value": "3.90 / 4.00" },
+      { "label": "Focus", "value": "IT Development & Network Engineering" }
+    ]
+  },
+  "skills": {
+    "title": "Skills",
+    "intro": "A mix of application development and network infrastructure, used directly in a live plant production environment.",
+    "groups": [
+      {
+        "name": "Application Development",
+        "items": ["Laravel", "REST API", "React Native", "Expo", "PHP", "JavaScript", "Git"]
+      },
+      {
+        "name": "Databases",
+        "items": ["MySQL", "Schema Design", "Aggregation Queries", "Cross-Database Sync", "Microsoft Access (migration)"]
+      },
+      {
+        "name": "Networking & Infrastructure",
+        "items": ["Windows Server", "Structured LAN & Cabling", "VLAN", "Switch Configuration", "Static & Dynamic Routing", "IP Planning", "Apache Virtual Host"]
+      },
+      {
+        "name": "Data & Other",
+        "items": ["SQL for Business Analysis", "Python (Pandas, NumPy)", "Dashboards & Reporting", "Data Cleaning", "Scheduled Backups"]
+      }
+    ]
+  },
+  "experience": {
+    "title": "Experience & Education",
+    "items": [
+      {
+        "role": "IT Staff (Contract)",
+        "org": "PT Indomatsumoto",
+        "period": "April 2026 – Present",
+        "bullets": [
+          "Started as an intern in April 2026, then on a contract from October 2026 to October 2027.",
+          "A two-person IT team, with me doing most of the fieldwork: building internal applications while managing the plant's IT infrastructure.",
+          "Built and deployed 12 internal apps (Laravel REST API + Expo/React Native) for QC, delivery, and part cataloguing, each on its own Apache virtual host on Windows Server.",
+          "Consolidated four separate field apps into two unified services (SiDapi & SijaQ) to simplify operator use.",
+          "Ran first-line helpdesk for ~35 of 40 workstations: network faults, printers, and PC and peripheral setup."
+        ]
+      },
+      {
+        "role": "Data Analysis Bootcamp (Distinction)",
+        "org": "MySkill",
+        "period": "January 2026",
+        "bullets": [
+          "Completed the data analysis bootcamp with Distinction (score 95).",
+          "SQL for business analysis, Python (Pandas, NumPy), and dashboard reporting."
+        ]
+      },
+      {
+        "role": "BNSP Certification — Intermediate Computer Network Technician",
+        "org": "BNSP · LSP Media Informatika",
+        "period": "2025",
+        "bullets": [
+          "Competence area: Network and Infrastructure. Valid for 3 years.",
+          "Structured cabling, VLAN segmentation, switch configuration, static and dynamic routing."
+        ]
+      },
+      {
+        "role": "Mobile Development Cohort",
+        "org": "Bangkit Academy",
+        "period": "2023",
+        "bullets": [
+          "Digital talent development program, Mobile Development track."
+        ]
+      },
+      {
+        "role": "B.Sc. Informatics Engineering",
+        "org": "Universitas Esa Unggul",
+        "period": "2020 – 2024",
+        "bullets": [
+          "GPA 3.90 / 4.00.",
+          "Relevant coursework: Computer Networks, Advanced Computer Networking & Lab, Operating Systems, Distributed Object Database."
+        ]
+      }
+    ]
+  },
+  "projectsDev": {
+    "title": "App Projects",
+    "intro": "Internal applications I designed, built, and deployed myself at PT Indomatsumoto. All use Laravel REST API + React Native (Expo) + MySQL, running on Windows Server.",
+    "ui": {
+      "problem": "Problem",
+      "solution": "Solution",
+      "cta": "View details →",
+      "stackLabel": "Stack"
+    },
+    "detailUi": {
+      "back": "← Back to project list",
+      "summary": "Summary",
+      "role": "My Role",
+      "how": "How the System Works",
+      "features": "Key Features",
+      "architecture": "Architecture",
+      "previous": "Previous Applications",
+      "gallery": "Screenshots",
+      "photoSoon": "Photo coming soon",
+      "previousShowPhotos": "View More",
+      "previousHidePhotos": "Hide"
+    },
+    "items": [
+      {
+        "slug": "sidapi",
+        "name": "SiDapi",
+        "tagline": "Dies check sheet + LHP input in one app",
+        "image": "",
+        "problem": "The dies team used two separate apps: one for the pre-production dies condition check sheet, another for entering the inspection result report (LHP). Data was entered twice, often out of sync, and hard to trace.",
+        "solution": "Merged cek-sheet-dies and input-lhp into one app (SiDapi). One Start Kerja → Cek Atom Dies → Finish Kerja flow, with no re-entry.",
+        "stack": ["Laravel", "REST API", "React Native", "Expo", "MySQL", "Windows Server"],
+        "detail": {
+          "summary": "SiDapi is an Android app for the dies team that unifies the dies check sheet and LHP production reporting into one three-mode flow: Start Kerja, Cek Atom Dies, and Finish Kerja. These two functions previously ran as two separate apps with separate databases. Since the first release it has gained Cek Kakotora, Batal LHP, and automatic blocking of NG dies.",
+          "role": "I designed the combined database schema, wrote the Laravel REST API, built the React Native app, and deployed the backend to Windows Server on its own Apache virtual host.",
+          "how": [
+            { "title": "Start Kerja", "desc": "The operator scans the LHP barcode, machine ID, and employee ID (PIC). The system locks the LHP to one operator and one machine, and rejects a PIC that still has an unfinished LHP." },
+            { "title": "Cek Atom Dies", "desc": "If the part uses a die, the operator scans the physical die (it must match the LHP's target die) and scores each point OK/NG using the die layout photo and check method. The system computes OK / OK-with-note / NG from the A/B grades." },
+            { "title": "Cek Kakotora (conditional)", "desc": "Shown only when the part + process has a registered Kakotora master. Check points are pulled per part and process, and the result must be recorded before Finish." },
+            { "title": "Finish Kerja", "desc": "LHP, machine, and PIC data are auto-filled. The operator enters the OK quantity, NG breakdown, and Loss Time details. Finish is rejected if the die (or Kakotora) hasn't been checked." },
+            { "title": "Sync to server", "desc": "Data is stored in MySQL; the LHP plan is pulled from the central database through a sync." }
+          ],
+          "features": [
+            "One flow for the dies check sheet and LHP — no double entry",
+            "Layered validation: duplicate LHP, dangling PIC, barcode format, and the physical die must match the target",
+            "Numbered die layout photos (upper/lower) and a reference photo per check point, uploaded from camera or file with cropping before saving (BMP format)",
+            "Automatic OK / OK-with-note / NG judgement based on A/B grades",
+            "Conditional Cek Kakotora per part + process, with a gate at Finish",
+            "Batal LHP with a reason (the reason list grows from operator input) and an audit trail",
+            "Automatic blocking of NG dies; unblocked by a Leader with a PIN and a mandatory repair note",
+            "NG breakdown and Loss Time entry at Finish",
+            "LHP plan synced from the central database"
+          ],
+          "architecture": [
+            { "label": "Backend", "value": "Laravel REST API — connected to 3 databases (dies, LHP, and central)" },
+            { "label": "Mobile", "value": "React Native (Expo), Android" },
+            { "label": "Database", "value": "MySQL (local dies + LHP, read-only central database)" },
+            { "label": "Deploy", "value": "Windows Server + Apache virtual host" }
+          ],
+          "previous": {
+            "body": "SiDapi replaces two legacy apps that ran independently:",
+            "apps": [
+              {
+                "name": "cek-sheet-dies",
+                "desc": "Pre-production dies condition inspection app. Its data was separate from reporting.",
+                "gallery": [
+                  { "src": "/images/developer/cek-sheet-dies-old-scan-layout.png", "caption": "Scanning the LHP barcode & die ID, plus a numbered photo layout (upper/lower die) of check points" },
+                  { "src": "/images/developer/cek-sheet-dies-old-judgement-ng.png", "caption": "Judgement result popup per part with the list of NG items" }
+                ]
+              },
+              {
+                "name": "input-lhp",
+                "desc": "Inspection result report entry app. Operators had to retype data already present in the check sheet.",
+                "gallery": [
+                  { "src": "/images/developer/monitoring-lhp-old-start.png", "caption": "The \"Monitoring LHP\" app: Start Kerja — scanning the LHP barcode, machine ID, and employee ID" },
+                  { "src": "/images/developer/monitoring-lhp-old-finish-rincian.png", "caption": "Finish Kerja: NG breakdown and Loss Time details" }
+                ]
+              }
+            ]
+          },
+          "gallery": [
+            {
+              "title": "1. Start Kerja",
+              "desc": "Starting work: locking an LHP assignment to one operator and one machine.",
+              "items": [
+                { "src": "/images/developer/sidapi-tab-start-kosong.png", "caption": "SiDapi Mobile main tabs: Start Kerja / Cek Atom Dies / Finish Kerja" },
+                { "src": "/images/developer/sidapi-start-terisi.png", "caption": "Scanning the LHP barcode, machine ID, and employee ID (PIC)" },
+                { "src": "/images/developer/sidapi-start-notif-berhasil.png", "caption": "Success notification directing the operator to Cek Atom Dies" }
+              ]
+            },
+            {
+              "title": "2. Cek Atom Dies",
+              "desc": "Die inspection, required before a part is considered done if that part uses a die.",
+              "items": [
+                { "src": "/images/developer/sidapi-cek-scan-fisik-dies.png", "caption": "Scanning the physical die ID, auto-validated against the LHP target" },
+                { "src": "/images/developer/sidapi-cek-visual-layout-dies.png", "caption": "Part info and a numbered photo layout (upper/lower die) of check points" },
+                { "src": "/images/developer/sidapi-cek-poin-grade.png", "caption": "Die check points with a grade score per item" }
+              ]
+            },
+            {
+              "title": "3. Finish Kerja",
+              "desc": "Wrapping up: reporting production output and machine downtime to the central server.",
+              "items": [
+                { "src": "/images/developer/sidapi-finish-data-otomatis.png", "caption": "LHP, machine, PIC, and die data auto-filled from the Start phase" },
+                { "src": "/images/developer/sidapi-finish-rincian-ng-losstime.png", "caption": "Entering OK quantity, NG breakdown, and Loss Time details — a SiDapi-specific feature" },
+                { "src": "/images/developer/sidapi-finish-notif-selesai.png", "caption": "LHP completed notification, data sent to the server" }
+              ]
+            },
+            {
+              "title": "4. Cek Kakotora (Update)",
+              "desc": "A conditional mode between Cek Atom Dies and Finish Kerja, shown when the part + process has a Kakotora master.",
+              "items": [
+                { "src": "", "caption": "Automatic redirect to Cek Kakotora mode after Start Kerja" },
+                { "src": "", "caption": "Kakotora check points with reference images and value input" },
+                { "src": "", "caption": "Finish rejected: this LHP hasn't been Kakotora-checked" }
+              ]
+            },
+            {
+              "title": "5. Batal LHP (Update)",
+              "desc": "An operator can cancel an LHP (wrong scan or part swapped); the trail is still recorded.",
+              "items": [
+                { "src": "", "caption": "Cancel button and the scan-LHP-barcode popup" },
+                { "src": "", "caption": "Picking or typing a cancel reason (the reason list grows from operator input)" }
+              ]
+            },
+            {
+              "title": "6. Blokir & Buka Blokir Dies (Update)",
+              "desc": "A die whose Cek Atom result is NG is blocked automatically; only a Leader can unblock it after entering a repair note.",
+              "items": [
+                { "src": "", "caption": "Scan rejected message: die is blocked (NG)" },
+                { "src": "", "caption": "Unblock menu (Leader): blocked dies list, repair note, and PIN" }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "slug": "sijaq",
+        "name": "SijaQ",
+        "tagline": "Jig check sheet + LHQ input in one app",
+        "image": "",
+        "problem": "Like the dies team, the quality team used two separate apps for the jig check sheet and the quality result report (LHQ) input. The flow was slow and data was inconsistent between apps.",
+        "solution": "Merged cek-sheet-jig and input-lhq into one app (SijaQ) with a single flow from jig inspection to quality report.",
+        "stack": ["Laravel", "REST API", "React Native", "Expo", "MySQL", "Windows Server"],
+        "detail": {
+          "summary": "SijaQ unifies jig inspection (check sheet) and quality result reporting (LHQ) for the QC team in a three-mode flow: Start Kerja, Cek Atom Jig, and Finish Kerja. It mirrors SiDapi's pattern for the jig and quality domain, and now includes automatic jig blocking plus a Leader menu for unblocking and adding masters.",
+          "role": "I built the combined schema, wrote the Laravel REST API, built the React Native app, and handled deployment on Windows Server.",
+          "how": [
+            { "title": "Start Kerja", "desc": "The operator scans the LHQ barcode, desk ID, and employee ID (PIC). The LHQ is locked to one operator and one work desk." },
+            { "title": "Cek Atom Jig", "desc": "The operator scans the physical jig (it must match the LHQ's target jig) and scores the checklist OK/NG per point. If the same operator just checked the same jig within the last hour, the previous result is copied automatically." },
+            { "title": "Grade report & blocking", "desc": "If any point is NG, a grade report shows whether the NG is fatal or still acceptable. If the final status is NG, the LHQ is cancelled automatically and the jig is blocked." },
+            { "title": "Finish Kerja", "desc": "PIC and desk are auto-filled. The operator enters the OK quantity and NG breakdown. Finish is rejected if the jig hasn't been checked." },
+            { "title": "Sync to server", "desc": "The LHQ plan is pulled from the central database; results are stored in MySQL." }
+          ],
+          "features": [
+            "A single Start Kerja → Cek Atom Jig → Finish Kerja flow",
+            "Layered validation: duplicate LHQ, dangling PIC, employee ID format, and the physical jig must match the target",
+            "Auto-skip of the jig check if the same operator checked the same jig within the last hour",
+            "Grade-based judgement with a fatal vs acceptable NG report",
+            "Automatic jig blocking on an NG judgement; unblocked by a Leader with a PIN and a mandatory repair note (more than one note allowed)",
+            "Leader menu: Unblock and Add Master (new jig or new check point, photo from camera or file with cropping before saving)",
+            "Batal LHQ with a reason and an audit trail",
+            "NG breakdown entry at Finish"
+          ],
+          "architecture": [
+            { "label": "Backend", "value": "Laravel REST API" },
+            { "label": "Mobile", "value": "React Native (Expo), Android" },
+            { "label": "Database", "value": "MySQL" },
+            { "label": "Deploy", "value": "Windows Server + Apache virtual host" }
+          ],
+          "previous": {
+            "body": "SijaQ replaces two legacy apps:",
+            "apps": [
+              {
+                "name": "cek-sheet-jig",
+                "desc": "Jig condition inspection app. Data was separate from the quality report.",
+                "gallery": [
+                  { "src": "/images/developer/cek-sheet-jig-old-scan.png", "caption": "Scanning the LHQ barcode & jig ID, validated against the target" },
+                  { "src": "/images/developer/cek-sheet-jig-old-judgement-ng.png", "caption": "Judgement result popup per part with the list of NG items" }
+                ]
+              },
+              {
+                "name": "input-lhq",
+                "desc": "Quality result report entry app. Check sheet data had to be retyped.",
+                "gallery": [
+                  { "src": "/images/developer/monitoring-lhq-old-start.png", "caption": "The \"Monitoring LHQ\" app: Start Kerja — scanning the LHQ barcode, desk ID, and employee ID" },
+                  { "src": "/images/developer/monitoring-lhq-old-pilih-ng.png", "caption": "Finish Kerja: popup to pick the NG component type" }
+                ]
+              }
+            ]
+          },
+          "gallery": [
+            {
+              "title": "1. Start Kerja",
+              "desc": "Starting work: locking an LHQ assignment to one operator and one work desk.",
+              "items": [
+                { "src": "/images/developer/sijaq-tab-start-kosong.png", "caption": "SijaQ Mobile main tabs: Start Kerja / Cek Atom Jig / Finish Kerja" },
+                { "src": "/images/developer/sijaq-start-scan-barcode.png", "caption": "Scanning the LHQ barcode auto-fills Part No & Part Name, then the desk and employee ID are scanned" },
+                { "src": "/images/developer/sijaq-start-notif-berhasil.png", "caption": "Success notification directing the operator to maintain the jig first" }
+              ]
+            },
+            {
+              "title": "2. Cek Atom Jig",
+              "desc": "Jig maintenance, required before a part is considered done.",
+              "items": [
+                { "src": "/images/developer/sijaq-cek-scan-fisik-jig.png", "caption": "Scanning the physical jig ID, auto-validated against the target" },
+                { "src": "/images/developer/sijaq-cek-proses-visual-grade.png", "caption": "Visual inspection process with a grade score per item" }
+              ]
+            },
+            {
+              "title": "3. Finish Kerja",
+              "desc": "Wrapping up: saving the result record to the central server.",
+              "items": [
+                { "src": "/images/developer/sijaq-finish-akses-ditolak.png", "caption": "Validation: finish access is denied if jig maintenance hasn't been done" },
+                { "src": "/images/developer/sijaq-finish-pilih-jenis-ng.png", "caption": "Popup to pick the NG component type (Appearance / Dimension / Function)" },
+                { "src": "/images/developer/sijaq-finish-input-hasil.png", "caption": "Entering OK quantity and NG details before confirming" }
+              ]
+            },
+            {
+              "title": "4. Blokir & Buka Blokir Jig (Leader)",
+              "desc": "A jig whose judgement is NG is blocked automatically; a Leader unblocks it with a PIN and a repair note.",
+              "items": [
+                { "src": "", "caption": "Scan rejected message: jig is blocked (NG)" },
+                { "src": "", "caption": "Leader menu: blocked jigs list (scrollable), repair notes, and PIN input" }
+              ]
+            },
+            {
+              "title": "5. Tambah Master (Leader)",
+              "desc": "A Leader adds a new jig or new check points directly from the app.",
+              "items": [
+                { "src": "", "caption": "Picking an existing jig or a new one — existing check points are listed in full" },
+                { "src": "", "caption": "Adding a check point with a photo (camera or file) and a Visual / Completeness / Function check type" }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "slug": "ata",
+        "name": "ATA",
+        "tagline": "Preventive caliper inspection — replacing a legacy Access program",
+        "image": "",
+        "problem": "Preventive caliper inspection was recorded through a legacy Microsoft Access program (InputDataCS.accdb) that ran on a single PC, was prone to corruption, and couldn't be used concurrently. Several databases stood alone with no synchronization.",
+        "solution": "Rewrote the entire Access program as a Laravel backend + mobile app, with data synchronization across several databases so inspection can be done from the field and the data stays consistent.",
+        "stack": ["Laravel", "REST API", "React Native", "Expo", "MySQL", "Windows Server"],
+        "detail": {
+          "summary": "ATA is a preventive caliper inspection system that replaces the Microsoft Access program InputDataCS.accdb. The legacy logic was re-mapped to a REST API and a mobile app, plus a sync mechanism between databases that previously were not connected.",
+          "role": "I dissected the structure and flow of InputDataCS.accdb, designed a new MySQL schema, wrote the Laravel REST API and the sync process, and built the mobile app for field inspection.",
+          "how": [
+            { "title": "Map the legacy program", "desc": "Tables, queries, and forms in InputDataCS.accdb were analysed to understand the caliper inspection rules." },
+            { "title": "Scan LHP & pick the stage", "desc": "The system pulls the part and process from the work plan, then the operator picks the Awal, Tengah, or Akhir stage. Stages must go in order and can't be duplicated for the same LHP." },
+            { "title": "Measure & enter values", "desc": "Each check point is measured 3 times (Value 1/2/3), manually or straight from a wireless caliper (Mitutoyo U-Wave over Bluetooth). Number format is validated and each value is compared against the tolerance limits (Std, Max, Min)." },
+            { "title": "Save & sync", "desc": "All check points are saved at once (atomically) to the central server with an ID2 key that matches the legacy data. The check master and part images are synchronized from the central database." }
+          ],
+          "features": [
+            "Replaces a single-PC Access program with a multi-user system",
+            "Values entered manually or from a wireless caliper (Mitutoyo U-Wave), with number format validation (max. 2 decimals)",
+            "Awal → Tengah → Akhir stages must go in order and can't be saved twice per LHP",
+            "Automatic OK/NG status against the tolerance limits (Std, Max, Min)",
+            "Check master and part image sync from the central database",
+            "Atomic save to the central server, compatible with legacy data (ID2)"
+          ],
+          "architecture": [
+            { "label": "Backend", "value": "Laravel REST API + sync process" },
+            { "label": "Mobile", "value": "React Native (Expo), Android" },
+            { "label": "Database", "value": "MySQL (several sources, synchronized)" },
+            { "label": "Deploy", "value": "Windows Server + Apache virtual host" }
+          ],
+          "previous": {
+            "body": "ATA replaces one legacy desktop program:",
+            "apps": [
+              { "name": "InputDataCS.accdb", "desc": "Microsoft Access program for entering caliper inspection data. Ran on a single PC, hard to share, and its data was not in sync with other systems." }
+            ]
+          },
+          "gallery": [
+            {
+              "title": "1. Pilih Tahap Cek",
+              "desc": "Starting a preventive inspection: determining the part, process, and check stage (Awal/Tengah/Akhir) before entering values.",
+              "items": [
+                { "src": "/images/developer/ata-pilih-tahap-scan.png", "caption": "Scanning the LHP barcode auto-fills Part No & Part Name, then the operator picks the shift and check stage" }
+              ]
+            },
+            {
+              "title": "2. Isi Nilai Pengukuran",
+              "desc": "Each check point is measured 3 times (Value 1/2/3), auto-validated against the tolerance limits (Std, Max, Min).",
+              "items": [
+                { "src": "/images/developer/ata-nilai-menunggu.png", "caption": "Check points waiting for input — each shows Std, Max, and Min" },
+                { "src": "/images/developer/ata-nilai-ok.png", "caption": "All three values entered and within tolerance — OK status" },
+                { "src": "/images/developer/ata-nilai-ng.png", "caption": "Out-of-tolerance values are automatically flagged NG" }
+              ]
+            },
+            {
+              "title": "3. Simpan Inspeksi",
+              "desc": "Data is sent as a single write to the central server, atomic per batch — if one point fails, everything rolls back.",
+              "items": [
+                { "src": "", "caption": "Confirming the ATA inspection save to the central server" },
+                { "src": "", "caption": "Success or failure status notification" }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "slug": "vica",
+        "name": "VICA",
+        "tagline": "Part catalogue + BIMA box in/out tracking",
+        "image": "",
+        "problem": "The part catalogue and BIMA box movements (in and out) were recorded manually, so box stock and location were often inaccurate.",
+        "solution": "A centralized part catalogue app that also records BIMA box in/out transactions, so box position and count are always tracked.",
+        "stack": ["Laravel", "REST API", "React Native", "Expo", "MySQL", "Windows Server"],
+        "detail": {
+          "summary": "VICA verifies that an Item Card matches its Label Parts, provides a part catalogue with photos, and — together with BIMA — records box in/out. It supports several customers (Yamaha and Suzuki) with their own barcode rules, so the warehouse and production teams share a single source of data.",
+          "role": "I designed the catalogue and transaction schema, wrote the Laravel REST API, and built the mobile app for recording in the warehouse area.",
+          "how": [
+            { "title": "Pick customer & method", "desc": "The operator picks the customer (Yamaha or Suzuki) so the matching barcode-reading rules are used, then chooses to scan the Item Card or the Label Part." },
+            { "title": "Scan Item Card & Label Part", "desc": "The Item Card barcode and the Label Part QR code are matched. The system counts the labels already scanned (resumable) and rejects duplicate labels." },
+            { "title": "Enter Box ID & save", "desc": "An OK status needs a Box ID; NG labels are recorded separately and verified by a Leader." },
+            { "title": "Part catalogue", "desc": "Scan a part number to see the reference photo and similar parts so the wrong part isn't picked. A Leader can add new parts, but they're validated against the BOM (level1) first — Part Name and Customer auto-fill from there, and the photo can be cropped before saving." },
+            { "title": "Record BIMA boxes", "desc": "Boxes are recorded in and out per session; the box count is calculated in real time and the movement history is kept." }
+          ],
+          "features": [
+            "Item Card and Label Part verification with duplicate protection",
+            "Barcode-parsing logic separated per customer through a single dispatcher file: Yamaha uses a 1D barcode, Suzuki uses QR codes in two formats (APT.SIM/GPT.SIM) with the part number in different positions",
+            "Suzuki 4W-TB2 and Suzuki Cikarang are kept as separate customers (data isn't mixed); an 11-digit Suzuki label part number is auto-padded to 15 digits to match the Item Card",
+            "Centralized part catalogue with reference photos and similar parts (e.g. left/right sides)",
+            "Adding to the catalogue is validated against the BOM (level1): a new part must already exist in the BOM; the photo can be cropped and overwritten by retaking it",
+            "Scanned-label counting with resume support",
+            "BIMA box in/out recording with movement history",
+            "Specific error messages depending on the cause (server connection failure vs. part not registered in the BOM)",
+            "Leader PIN is stored in a separate config file and can be changed without touching code; a \"still in development\" popup shows for customers with no logic yet (e.g. SAI)",
+            "Rolled out (yokotenkai) to a sister company as VICA IMUR — configured via .env, separate Android package"
+          ],
+          "architecture": [
+            { "label": "Backend", "value": "Laravel REST API" },
+            { "label": "Mobile", "value": "React Native (Expo), Android" },
+            { "label": "Database", "value": "MySQL, plus a read-only connection to the BOM database for new-part validation" },
+            { "label": "Deploy", "value": "Windows Server + Apache virtual host" }
+          ],
+          "gallery": [
+            {
+              "title": "1. Scan Item Card & Label Part",
+              "desc": "Locking one Item Card to the correct set of Label Parts, scanned directly on the shop floor.",
+              "items": [
+                { "src": "/images/developer/vica-scan-label-fisik.png", "caption": "Scanning the 1D barcode on a physical label out on the floor" },
+                { "src": "/images/developer/vica-scan-qr-label.png", "caption": "Scanning the part label's QR code" },
+                { "src": "/images/developer/vica-form-item-card.png", "caption": "Item Card, Box ID, and Label Part form — OK scan result with the part photo & similar parts" },
+                { "src": "/images/developer/vica-konfirmasi-simpan.png", "caption": "Save confirmation when some label parts still haven't been scanned" }
+              ]
+            },
+            {
+              "title": "2. Cek Katalog Part & Box Masuk/Keluar",
+              "desc": "Helping the operator recognize the physical part via a reference photo, and picking a verification method.",
+              "items": [
+                { "src": "/images/developer/vica-pilih-menu.png", "caption": "VICA main menu: View Catalogue / Verify Item Card" },
+                { "src": "/images/developer/vica-pilih-metode-cek.png", "caption": "Choosing a check method: scan the Item Card or Label Part barcode" },
+                { "src": "/images/developer/vica-katalog-part.png", "caption": "Part catalogue: part number, component name, and reference photo" }
+              ]
+            },
+            {
+              "title": "3. Multi-Konsumen & Tambah Katalog (Update)",
+              "desc": "Several customers with different barcode rules, and a Leader can add parts to the catalogue.",
+              "items": [
+                { "src": "/images/developer/vica-popup-pilih-konsumen.png", "caption": "Customer picker popup (SAI, SUZUKI 4W-TB2, SUZUKI Cikarang, YIMM PG, YIMM WJ)" },
+                { "src": "/images/developer/vica-suzuki-hasil-scan-ok.png", "caption": "OK scan result for a Suzuki Item Card — Item Card & Label Part numbers match" },
+                { "src": "/images/developer/vica-tambah-katalog-form.png", "caption": "Add Catalogue (Leader): form for part number, part name, customer, similar part, and photo" }
+              ]
+            },
+            {
+              "title": "4. Validasi BOM & PIN Leader (Update)",
+              "desc": "New parts added via Add Catalogue are validated against the BOM first, and the Leader PIN can now be changed from a separate config file.",
+              "items": [
+                { "src": "/images/developer/vica-bom-ditolak.png", "caption": "Rejected message: part number not found in the BOM (level1)" },
+                { "src": "/images/developer/vica-part-sudah-ada-foto.png", "caption": "An already-registered part number: Part Name & Customer auto-filled, existing photo shown with a warning it'll be overwritten if retaken" },
+                { "src": "/images/developer/vica-konsumen-under-dev.png", "caption": "\"Still in development\" popup when picking a customer with no logic yet (SAI)" }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "slug": "atom-delivery",
+        "name": "Atom Delivery",
+        "tagline": "Pre-departure fleet inspection with a 27-item checklist",
+        "image": "",
+        "problem": "Vehicle checks and driver document completeness before departure were done manually on paper. Expired documents (SIM/KIR/STNK/APAR) often slipped through, and checklist results were hard to consolidate.",
+        "solution": "A pre-departure inspection app: scan the plate number to pull driver data and document validity, a 27-item checklist with automatic OK / OK-with-note / NG scoring.",
+        "stack": ["Laravel", "REST API", "React Native", "Expo", "MySQL", "Windows Server"],
+        "detail": {
+          "summary": "Atom Delivery checks fleet readiness before departure: driver identity and documents, vehicle condition through a 27-item checklist, and a final status decided automatically from the item results.",
+          "role": "I designed the vehicle/driver/document master schema, wrote the Laravel REST API, and built the mobile app for the officer at the departure post.",
+          "how": [
+            { "title": "Scan the plate number", "desc": "The officer scans or types the vehicle plate number." },
+            { "title": "Show driver & document data", "desc": "The system shows the driver's data and the validity of SIM, KIR, STNK, and APAR, with a marker when a date is near or past." },
+            { "title": "27-item checklist", "desc": "The officer scores each vehicle condition item." },
+            { "title": "Automatic scoring", "desc": "The final status OK / OK-with-note / NG is computed automatically from the combination of item results and document status." }
+          ],
+          "features": [
+            "Scan the plate number to pull driver and document data",
+            "Check SIM / KIR / STNK / APAR validity",
+            "27-item vehicle condition checklist",
+            "Automatic OK / OK-with-note / NG scoring",
+            "Daily inspection summary per vehicle"
+          ],
+          "architecture": [
+            { "label": "Backend", "value": "Laravel REST API" },
+            { "label": "Mobile", "value": "React Native (Expo), Android" },
+            { "label": "Database", "value": "MySQL" },
+            { "label": "Deploy", "value": "Windows Server + Apache virtual host" }
+          ],
+          "gallery": [
+            {
+              "title": "1. Input Sesi",
+              "desc": "Validating the vehicle and driver before the checklist opens.",
+              "items": [
+                { "src": "", "caption": "Picking the check date (Day/Month/Year dropdown)" },
+                { "src": "", "caption": "Scanning the plate barcode, validated against the vehicle master" },
+                { "src": "", "caption": "Driver & document info (SIM/KIR/STNK/APAR), flagged red when past due" },
+                { "src": "", "caption": "Picking the destination from the destination master list" }
+              ]
+            },
+            {
+              "title": "2. Cek 27 Poin",
+              "desc": "Vehicle checklist, each point scored OK/NG with an A/B grade badge.",
+              "items": [
+                { "src": "", "caption": "27-point checklist with a Grade A/B badge per item" },
+                { "src": "", "caption": "Preview of items flagged NG before submitting" }
+              ]
+            },
+            {
+              "title": "3. Judgement",
+              "desc": "The final status is computed automatically from the combination of grade and OK/NG results.",
+              "items": [
+                { "src": "", "caption": "NG summary popup after the data is saved successfully" },
+                { "src": "", "caption": "Final status: OK / OK-with-note / NG" }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "slug": "input-lhp-imur",
+        "name": "Input LHP IMUR",
+        "tagline": "Adapting the LHP input app for a sister company (IMUR)",
+        "image": "",
+        "problem": "IMUR, a sister company, needed an inspection result report entry app similar to Indomatsumoto's, but with different master data, forms, and approval flow.",
+        "solution": "Adapted the existing LHP input app to IMUR's needs: adjusting master data, inspection items, and naming, without rebuilding from scratch.",
+        "stack": ["Laravel", "REST API", "React Native", "Expo", "MySQL", "Windows Server"],
+        "detail": {
+          "summary": "Input LHP IMUR is a version of the LHP input app tailored for IMUR. Its base is the same as Indomatsumoto's LHP app, with adjustments to master data and IMUR-specific flow.",
+          "role": "I separated the reusable parts of the LHP app, then adjusted configuration, master data, and forms for IMUR, and deployed a separate instance.",
+          "how": [
+            { "title": "Separate the common parts", "desc": "The core LHP input logic was separated from company-specific data." },
+            { "title": "Adjust master data", "desc": "Inspection items, naming, and references were changed to IMUR's standard." },
+            { "title": "Separate instance", "desc": "IMUR's backend and database run as their own instance on Windows Server." },
+            { "title": "Test with the IMUR team", "desc": "Forms and flow were verified with IMUR users before routine use." }
+          ],
+          "features": [
+            "Shared codebase with Indomatsumoto's LHP app",
+            "IMUR-specific master data and inspection items",
+            "Separate backend and database instance",
+            "Form adjustments without a rebuild"
+          ],
+          "architecture": [
+            { "label": "Backend", "value": "Laravel REST API (IMUR instance)" },
+            { "label": "Mobile", "value": "React Native (Expo), Android" },
+            { "label": "Database", "value": "MySQL (separate from Indomatsumoto)" },
+            { "label": "Deploy", "value": "Windows Server + Apache virtual host" }
+          ],
+          "gallery": [
+            { "src": "", "caption": "IMUR LHP input form" },
+            { "src": "", "caption": "IMUR-specific master data" }
+          ]
+        }
+      }
+    ]
+  },
+  "projectsNetwork": {
+    "title": "Network & Infrastructure Projects",
+    "intro": "Network and infrastructure work at the PT Indomatsumoto plant, plus case studies from PPKD training (VLAN, routing, Mikrotik, firewall).",
+    "ui": { "cta": "View details →" },
+    "detailUi": {
+      "back": "← Back to network project list",
+      "summary": "Summary",
+      "details": "Work Details",
+      "tools": "Tools & Technologies",
+      "gallery": "Screenshots",
+      "photoSoon": "Photo coming soon"
+    },
+    "items": [
+      {
+        "slug": "lan-plant",
+        "name": "Plant LAN Network Management",
+        "summary": "Maintaining the LAN for around 40 workstations at the plant.",
+        "bullets": [
+          "Structured cabling and IP planning for production and office areas",
+          "Switch configuration and connectivity troubleshooting",
+          "Topology map: Fiber WAN, Cisco Meraki, Mikrotik router, Huawei LTE, TP-Link switch",
+          "24-port TP-Link switch documented: 15 ports used, 9 free"
+        ],
+        "tools": ["Structured Cabling", "Switch", "IP Planning"],
+        "image": "",
+        "gallery": [
+          { "src": "/images/network/plant-topologi-sekarang.png", "caption": "Current plant network topology: Fiber WAN to the Fiber Router, Cisco Meraki as the central point to the Mikrotik router, the Huawei LTE, and the TP-Link switch; the application server and an access point hang off the switch." },
+          { "src": "/images/network/plant-port-switch.png", "caption": "Port usage of the 24-port TP-Link switch: 15 used (CCTV, server, Meraki uplink, warehouse, PPC, office, production, machines, measuring room, access points) and 9 free." }
+        ]
+      },
+      {
+        "slug": "windows-server-admin",
+        "name": "Windows Server Administration",
+        "summary": "Managing Windows Server for shared services in the plant.",
+        "bullets": [
+          "File and print sharing for production and office teams",
+          "User access rights management",
+          "Hosting 12 internal apps on separate Apache virtual hosts",
+          "Maintenance and monitoring to keep services running"
+        ],
+        "tools": ["Windows Server", "Apache", "File & Print Sharing", "User Access"],
+        "image": "",
+        "gallery": [
+          { "src": "/images/network/windows-server-file-print-sharing.png", "caption": "File Explorer showing folders and a printer (Epson L120) shared over the office network" },
+          { "src": "/images/network/windows-server-user-accounts.png", "caption": "A dedicated local account for file sharing, set up in Computer Management" },
+          { "src": "/images/network/windows-server-hak-akses-folder.png", "caption": "Folder share permissions configured through the Security tab" },
+          { "src": "/images/network/windows-server-hosting-virtual-host.png", "caption": "httpd.conf configuration: each internal app gets its own Apache virtual host port" }
+        ]
+      },
+      {
+        "slug": "backup-database",
+        "name": "Scheduled Database Backup",
+        "summary": "Scheduling and verifying backups of production databases.",
+        "bullets": [
+          "Weekly backup of all internal-app MySQL databases",
+          "Periodic verification of backup results",
+          "Documented recovery procedure"
+        ],
+        "tools": ["MySQL", "Task Scheduler", "Backup & Restore"],
+        "image": "",
+        "gallery": [
+          { "src": "/images/network/backup-database-folder-mingguan.png", "caption": "Weekly MySQL backup folders on the network share, dated folder naming (YYYYMMDD)" }
+        ]
+      },
+      {
+        "slug": "it-helpdesk",
+        "name": "IT Helpdesk & First-line Support",
+        "summary": "First-line IT support for around 35 of 40 workstations in the plant.",
+        "bullets": [
+          "Troubleshoot hardware, software, and network issues",
+          "PC and peripheral setup and configuration",
+          "Handling printer and internet faults",
+          "Guiding users on internal applications"
+        ],
+        "tools": ["Troubleshooting", "Hardware", "Printer", "User Support"],
+        "image": ""
+      },
+      {
+        "slug": "intranet-tablet-operator",
+        "name": "Intranet Design for Operator Tablets (Proposal)",
+        "summary": "Presented 25 Nov 2026: keep operator tablets in the press area off the internet while they still reach the local app server. A proposal, not yet running.",
+        "bullets": [
+          "App mapping: 11 Android apps, 1 PWA, and 15 websites need no internet in use; 3 QC websites still need it for outbound notifications",
+          "Proof: a phone showing \"No internet\" still displays server data, matching a direct database query",
+          "Proposal: a dedicated operator VLAN on the press-area access point port, firewall Allow to the server and local DNS/DHCP, Deny to the internet (Allow above Deny). Test on two tablets: app opens, internet fails",
+          "Finding: one server runs every app and MySQL. CPU hit 100% (MySQL 70.8%). Upgrade requested once the load is proven",
+          "Support requested from Indomobil head office: VLAN and SSID, firewall, extra access points, joint test, server upgrade"
+        ],
+        "tools": ["Network Topology", "VLAN", "Firewall", "Access Point", "Cisco Meraki", "Mikrotik", "Capacity Monitoring"],
+        "image": "",
+        "gallery": [
+          { "src": "/images/network/plant-topologi-sekarang.png", "caption": "Before: the current topology. Tablets A and B connect through the press-area access point, which sits on the same switch as the office network." },
+          { "src": "/images/network/plant-topologi-usulan.png", "caption": "After (proposed): the press-area access point is pointed straight at the local application server, separate from the internet path." },
+          { "src": "/images/network/plant-port-switch.png", "caption": "TP-Link switch port usage; port 22 (yellow) is the operator tablets' access point link." },
+          { "src": "/images/network/plant-beban-server.png", "caption": "Server specification and Task Manager while the CPU is saturated: CPU 100%, MySQL 70.8%, RAM 48%." }
+        ]
+      },
+      {
+        "slug": "ppkd-enterprise-vlan-bgp",
+        "name": "(PPKD) Enterprise Multi-VLAN & BGP Network",
+        "summary": "Final case study: a 5-division network + data center in Packet Tracer with VLANs, trunking, BGP, DHCP, DNS, FTP, and a firewall.",
+        "bullets": [
+          "Extended-tree topology: data center + 5 divisions, with a cost analysis",
+          "One VLAN per division, trunk on the core switch, router-on-a-stick (802.1Q)",
+          "BGP between the Core and Server routers, per-division DHCP, DNS and FTP",
+          "Firewall blocks the proxy from the Sales and General Affairs divisions, proven by before/after ping"
+        ],
+        "tools": ["VLAN", "802.1Q Trunking", "BGP", "DHCP", "Firewall", "Cisco Packet Tracer"],
+        "gallery": [
+          { "src": "/images/network/ppkd-enterprise-topologi.png", "caption": "Extended-tree topology: data center + 5 divisions (Sales, Executive, IT, HR, General Affairs), one switch per division." },
+          { "src": "/images/network/ppkd-enterprise-vlan-penjualan.png", "caption": "Example of one division's segment: Sales on VLAN 320, subnet 200.140.10.0/27." },
+          { "src": "/images/network/ppkd-enterprise-hitung-subnet.png", "caption": "Manual subnet calculation for the data center 90.90.90.0/27: 8 subnets, 30 hosts per subnet." },
+          { "src": "/images/network/ppkd-enterprise-buat-vlan.png", "caption": "Creating VLANs 110, 172, 271, 291, and 320 on the core switch." },
+          { "src": "/images/network/ppkd-enterprise-trunk.png", "caption": "Trunk port configuration on the core switch toward each division's switch and the router." },
+          { "src": "/images/network/ppkd-enterprise-roas-dhcp.png", "caption": "Router-on-a-stick: one dot1Q subinterface per VLAN with a DHCP pool per division on the core router." },
+          { "src": "/images/network/ppkd-enterprise-bgp-config.png", "caption": "BGP configuration on the core router: the Server Router neighbour and the networks it advertises." },
+          { "src": "/images/network/ppkd-enterprise-tabel-routing.png", "caption": "Core router routing table: routes to the server network learned through BGP (code B)." },
+          { "src": "/images/network/ppkd-enterprise-firewall-rule.png", "caption": "Firewall rules on the Proxy Server: Deny for the Sales and General Affairs networks, Allow for the other divisions." },
+          { "src": "/images/network/ppkd-enterprise-ping-firewall.png", "caption": "Ping test to the Proxy Server after the firewall is on: Sales and General Affairs PCs Failed, other divisions Successful." }
+        ]
+      },
+      {
+        "slug": "ppkd-gns3-redistribution",
+        "name": "(PPKD) Static, RIPv2, EIGRP, OSPF Routing in GNS3",
+        "summary": "One 3-router GNS3 topology, configured in turn with 4 routing protocols.",
+        "bullets": [
+          "3-router topology and an IP/subnet table",
+          "Static → RIPv2 → EIGRP → OSPF on the same topology",
+          "DHCP per segment",
+          "Cross-router ping proves each protocol works"
+        ],
+        "tools": ["Static Routing", "RIPv2", "EIGRP", "OSPF", "GNS3", "Cisco IOS"],
+        "gallery": [
+          { "src": "/images/network/ppkd-gns3-topologi.png", "caption": "3-router topology in GNS3 with serial links 10.10.10.0/30 and 10.10.20.0/30, and LAN segments 192.168.1.0, 2.0, and 3.0 /24." },
+          { "src": "/images/network/ppkd-gns3-static-route.png", "caption": "Static routing: R1's routing table with S routes to 192.168.2.0 and 192.168.3.0." },
+          { "src": "/images/network/ppkd-gns3-rip-route.png", "caption": "RIPv2: R1's routing table, routes learned automatically (code R, AD 120)." },
+          { "src": "/images/network/ppkd-gns3-rip-ping.png", "caption": "Ping from PC1 to 192.168.3.1 succeeds once RIPv2 is running." },
+          { "src": "/images/network/ppkd-gns3-eigrp-route.png", "caption": "EIGRP: R1's routing table with D routes (AD 90)." },
+          { "src": "/images/network/ppkd-gns3-eigrp-ping.png", "caption": "Ping from PC1 to 192.168.3.1 succeeds once EIGRP is running." },
+          { "src": "/images/network/ppkd-gns3-ospf-route.png", "caption": "OSPF: R1's routing table with O routes (AD 110)." },
+          { "src": "/images/network/ppkd-gns3-ospf-ping.png", "caption": "Ping from PC1 to 192.168.3.1 succeeds once OSPF is running." }
+        ]
+      },
+      {
+        "slug": "ppkd-wan-bgp-firewall",
+        "name": "(PPKD) 4-Router WAN with BGP & Firewall",
+        "summary": "Practical exam: 4 routers over serial links, BGP between them, then a firewall proven with a before/after ping.",
+        "bullets": [
+          "WAN topology: server, Cloud, DSL Modem, Routers A–D",
+          "BGP on every router",
+          "Firewall blocks ping to the proxy server (before/after test)",
+          "Device list and cost estimate"
+        ],
+        "tools": ["BGP", "WAN Serial Link", "Cloud/DSL Modem", "Firewall", "Cisco Packet Tracer"],
+        "gallery": [
+          { "src": "/images/network/ppkd-wan-topologi.png", "caption": "WAN topology: server, Cloud, DSL Modem, and Routers A–D with a switch and PCs in each building." },
+          { "src": "/images/network/ppkd-wan-route-a.png", "caption": "Router A routing table: routes to the other routers' networks learned through BGP (code B)." },
+          { "src": "/images/network/ppkd-wan-route-b.png", "caption": "Router B routing table." },
+          { "src": "/images/network/ppkd-wan-route-c.png", "caption": "Router C routing table." },
+          { "src": "/images/network/ppkd-wan-bgp-config.png", "caption": "BGP configuration on Router B: neighbours 10.10.10.1 (AS 100) and 20.20.20.2 (AS 130), session state Up." },
+          { "src": "/images/network/ppkd-wan-ping-sebelum.png", "caption": "Ping to the server before the firewall: all Successful." },
+          { "src": "/images/network/ppkd-wan-ping-sesudah.png", "caption": "Ping to the server after the firewall: PC A1 and A2 Failed." }
+        ]
+      },
+      {
+        "slug": "ppkd-mikrotik-hotspot",
+        "name": "(PPKD) Mikrotik: Hotspot, Filtering & Bandwidth",
+        "summary": "Team FAAV assignment (Fauzan Nabiltaqi, Alvin Ramdhani, Muhammad Ammar, and me): RouterOS from scratch to a voucher hotspot.",
+        "bullets": [
+          "CLI basics: interfaces, IP, DHCP client and server",
+          "Content blocking with Firewall Filter, Web Proxy, and Layer 7",
+          "Per-client speed limits with Queue",
+          "Hotspot and vouchers through Mikhmon"
+        ],
+        "tools": ["Mikrotik RouterOS", "Hotspot", "Firewall Filter", "Web Proxy", "Layer 7 Protocol", "Queue / Bandwidth", "Mikhmon"],
+        "gallery": [
+          { "src": "/images/network/ppkd-mikrotik-interface.png", "caption": "Naming RouterOS interfaces per team member (ether1-isp, ether2-ammar, ether3-vinsen, etc.)." },
+          { "src": "/images/network/ppkd-mikrotik-dhcp.png", "caption": "DHCP Server wizard: client address range 192.130.20.2–254." },
+          { "src": "/images/network/ppkd-mikrotik-ping.png", "caption": "Ping test from the RouterOS terminal: 6 sent, 6 received, 0% loss." },
+          { "src": "/images/network/ppkd-mikrotik-filter-rule.png", "caption": "Firewall Filter Rule: blocking by Dst. Address on the forward chain." },
+          { "src": "/images/network/ppkd-mikrotik-filter-hasil.png", "caption": "Filter Rule result: the target site cannot be opened from the client (This site can't be reached)." },
+          { "src": "/images/network/ppkd-mikrotik-l7.png", "caption": "Layer 7 Protocol: a regex pattern that matches the blocked domain name." },
+          { "src": "/images/network/ppkd-mikrotik-l7-sebelum.jpg", "caption": "Before the Layer 7 rule: the site opens normally." },
+          { "src": "/images/network/ppkd-mikrotik-l7-sesudah.png", "caption": "After the Layer 7 rule: the connection is reset." },
+          { "src": "/images/network/ppkd-mikrotik-queue.png", "caption": "Simple Queue per client: 5M upload/download limit per interface." },
+          { "src": "/images/network/ppkd-mikrotik-speed-sebelum.jpg", "caption": "Speed test before the limit: about 44 Mbps download." },
+          { "src": "/images/network/ppkd-mikrotik-speed-sesudah.jpg", "caption": "Speed test after the limit: about 4.96 Mbps download." },
+          { "src": "/images/network/ppkd-mikrotik-wlan-mode.png", "caption": "Wireless: interface mode set to ap bridge." },
+          { "src": "/images/network/ppkd-mikrotik-security-profile.png", "caption": "Security profile for the wireless hotspot." },
+          { "src": "/images/network/ppkd-mikrotik-hotspot-setup.png", "caption": "Hotspot Setup wizard: entering the hotspot server's DNS name." },
+          { "src": "/images/network/ppkd-mikrotik-mikhmon-login.jpg", "caption": "Mikhmon login page for managing the hotspot and vouchers." },
+          { "src": "/images/network/ppkd-mikrotik-generate-voucher.png", "caption": "Mikhmon voucher Generate form: quantity, user mode, name length, and a 1-minute profile." }
+        ]
+      },
+      {
+        "slug": "ppkd-firewall-protokol",
+        "name": "(PPKD) Firewall Rules by Protocol: IP, ICMP, TCP, UDP",
+        "summary": "Report of 2 June 2025: firewall behaviour differs by protocol, tested with ping, browser, and nslookup.",
+        "bullets": [
+          "IP: Deny cuts that IP's traffic; Allow must cover every permitted IP",
+          "ICMP: Deny blocks ping and web; Allow only opens ping",
+          "TCP: port 80 Allow and 443 Deny make HTTP open and HTTPS time out",
+          "UDP: Deny on port 53 makes nslookup fail (Host Name Unresolved)"
+        ],
+        "tools": ["Firewall", "ICMP", "TCP/UDP", "DNS", "Cisco Packet Tracer"],
+        "gallery": [
+          { "src": "/images/network/ppkd-fw-topologi.png", "caption": "Topology: one server running the firewall and 3 PCs through a switch, all on DHCP." },
+          { "src": "/images/network/ppkd-fw-ip-rule.png", "caption": "IP-based firewall rule: Deny for 190.160.10.1, Allow for the other IPs." },
+          { "src": "/images/network/ppkd-fw-tcp-rule.png", "caption": "Protocol-based rules: ICMP Deny/Allow per IP, TCP port 80 Allow, TCP port 443 Deny." },
+          { "src": "/images/network/ppkd-fw-http-ok.png", "caption": "HTTP (port 80) allowed: the web page opens." },
+          { "src": "/images/network/ppkd-fw-https-blocked.png", "caption": "HTTPS (port 443) denied: the browser shows Request Timeout." },
+          { "src": "/images/network/ppkd-fw-nslookup-ok.png", "caption": "Before the UDP rule: nslookup test.com is answered with 190.160.10.100." },
+          { "src": "/images/network/ppkd-fw-udp-rule.png", "caption": "UDP rule: Deny on local port 53 (DNS)." },
+          { "src": "/images/network/ppkd-fw-dns-blocked.png", "caption": "After the UDP rule: the browser shows Host Name Unresolved." }
+        ]
+      },
+      {
+        "slug": "ppkd-vlan-server-troubleshooting",
+        "name": "(PPKD) Inter-VLAN, DHCP, DNS, Email & FTP: Trunk Troubleshooting",
+        "summary": "Multilayer switch, 2 access switches, a web/DHCP/DNS/email server, and an FTP file server. A real problem: PCs got an IP but could only ping inside their own VLAN.",
+        "bullets": [
+          "Topology: multilayer switch, 2 access switches, VLAN 10 and 20",
+          "DHCP, DNS (jaringan.com), and email on the same server; separate servers cause \"server not found\"",
+          "Problem: ping only worked inside one VLAN. Fix: check trunk and VLAN on every switch, re-test until Successful",
+          "Another problem: some PCs got random IPs because the second server's DHCP was off",
+          "Final test: email and FTP file transfer between PCs"
+        ],
+        "tools": ["VLAN", "Trunking", "Multilayer Switch", "DHCP", "DNS", "Email", "FTP", "Cisco Packet Tracer"],
+        "gallery": [
+          { "src": "/images/network/ppkd-vs-topologi.png", "caption": "Topology: multilayer switch, 2 access switches, web/DHCP/DNS/email server, file server (FTP), and PCs on VLAN 10 and 20." },
+          { "src": "/images/network/ppkd-vs-multilayer.png", "caption": "Multilayer switch configuration: VLAN 10 and 20, VLAN interfaces, dot1q trunk, and ip routing." },
+          { "src": "/images/network/ppkd-vs-switch-vlan.png", "caption": "Access switch configuration: VLAN jarkom (10) and ppkd (20) with their port assignment." },
+          { "src": "/images/network/ppkd-vs-dhcp.png", "caption": "DHCP service on the server: pool, default gateway, and DNS server." },
+          { "src": "/images/network/ppkd-vs-dns.png", "caption": "DNS service: the jaringan.com record pointing to the server IP." },
+          { "src": "/images/network/ppkd-vs-ping.png", "caption": "Ping (PDU) results between PCs and servers: Successful." },
+          { "src": "/images/network/ppkd-vs-email.png", "caption": "Email setup on the PC: the domain and mail server match the DNS and server created earlier." },
+          { "src": "/images/network/ppkd-vs-ftp.png", "caption": "FTP service on the file server: user accounts and permissions for file transfer." }
+        ]
+      }
+    ]
+  },
+  "contact": {
+    "title": "Contact",
+    "intro": "Open to opportunities in IT Development and Network Engineering from 2026. Reach me through the channels below.",
+    "email": "vinsensiusadrian123@gmail.com",
+    "linkedin": "linkedin.com/in/xm21",
+    "github": "{{isi username github}}",
+    "phone": "+62 858 9014 2340",
+    "location": "East Jakarta, Indonesia",
+    "cvHref": "/images/cv/cv-network-infrastructure.pdf",
+    "cvLabel": "Download CV (PDF)",
+    "labels": {
+      "email": "Email",
+      "linkedin": "LinkedIn",
+      "github": "GitHub",
+      "phone": "Phone",
+      "location": "Location"
+    }
+  },
+  "footer": {
+    "text": "© 2026 Vinsensius Adrian Wijaya. Built with Next.js."
+  }
+}

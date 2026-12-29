@@ -1,0 +1,847 @@
+{
+  "meta": {
+    "name": "Vinsensius Adrian Wijaya",
+    "nick": "Xavier",
+    "initials": "VA"
+  },
+  "nav": {
+    "about": "Tentang",
+    "skills": "Keahlian",
+    "experience": "Pengalaman",
+    "projectsDev": "Proyek Aplikasi",
+    "projectsNetwork": "Proyek Jaringan",
+    "contact": "Kontak",
+    "openMenu": "Buka menu",
+    "closeMenu": "Tutup menu"
+  },
+  "hero": {
+    "kicker": "Teknisi Jaringan, IT Support & Developer",
+    "name": "Vinsensius Adrian Wijaya",
+    "tagline": "Jaringan LAN, Windows Server, helpdesk, dan 12 aplikasi internal di pabrik otomotif. Tim IT berdua, saya yang paling banyak turun ke lapangan.",
+    "ctaProjects": "Lihat Proyek",
+    "ctaContact": "Hubungi Saya"
+  },
+  "about": {
+    "title": "Tentang Saya",
+    "photo": "/images/profile/photo.jpg",
+    "p1": "Lulusan Teknik Informatika Universitas Esa Unggul (IPK 3,90), bersertifikat BNSP Teknisi Jaringan Komputer Madya. Di PT Indomatsumoto (pabrik komponen otomotif, Bekasi) saya di tim IT berdua dan paling banyak menangani pekerjaan lapangan.",
+    "p2": "Saya merawat jaringan LAN, Windows Server, dan helpdesk, serta membangun aplikasi internal (Laravel + React Native). Terbiasa menuntaskan masalah dari hulu ke hilir.",
+    "facts": [
+      { "label": "Lokasi", "value": "Jakarta Timur, Indonesia" },
+      { "label": "Pendidikan", "value": "S1 Teknik Informatika, Universitas Esa Unggul" },
+      { "label": "IPK", "value": "3,90 / 4,00" },
+      { "label": "Fokus", "value": "IT Development & Network Engineering" }
+    ]
+  },
+  "skills": {
+    "title": "Keahlian",
+    "intro": "Kombinasi pengembangan aplikasi dan infrastruktur jaringan, dipakai langsung di lingkungan produksi pabrik.",
+    "groups": [
+      {
+        "name": "Pengembangan Aplikasi",
+        "items": ["Laravel", "REST API", "React Native", "Expo", "PHP", "JavaScript", "Git"]
+      },
+      {
+        "name": "Basis Data",
+        "items": ["MySQL", "Perancangan Skema", "Query Agregasi", "Sinkronisasi Antar-Database", "Microsoft Access (migrasi)"]
+      },
+      {
+        "name": "Jaringan & Infrastruktur",
+        "items": ["Windows Server", "LAN & Cabling Terstruktur", "VLAN", "Konfigurasi Switch", "Routing Statis & Dinamis", "IP Planning", "Apache Virtual Host"]
+      },
+      {
+        "name": "Data & Lainnya",
+        "items": ["SQL untuk Analisis Bisnis", "Python (Pandas, NumPy)", "Dashboard & Pelaporan", "Data Cleaning", "Backup Terjadwal"]
+      }
+    ]
+  },
+  "experience": {
+    "title": "Pengalaman & Pendidikan",
+    "items": [
+      {
+        "role": "IT Staff (Kontrak)",
+        "org": "PT Indomatsumoto",
+        "period": "April 2026 – Sekarang",
+        "bullets": [
+          "Magang sejak April 2026, lalu karyawan kontrak sejak Oktober 2026 sampai Oktober 2027.",
+          "Tim IT berdua, dengan saya yang paling banyak terjun ke lapangan: membangun aplikasi internal sekaligus mengelola infrastruktur TI pabrik.",
+          "Membangun dan men-deploy 12 aplikasi internal (Laravel REST API + Expo/React Native) untuk QC, pengiriman, dan katalog part, masing-masing pada virtual host Apache tersendiri di Windows Server.",
+          "Menggabungkan empat aplikasi lapangan terpisah menjadi dua layanan terpadu (SiDapi & SijaQ) untuk menyederhanakan pemakaian operator.",
+          "Menjalankan helpdesk lini pertama untuk ~35 dari 40 workstation: gangguan jaringan, printer, serta pemasangan PC dan periferal."
+        ]
+      },
+      {
+        "role": "Data Analysis Bootcamp (Distinction)",
+        "org": "MySkill",
+        "period": "Januari 2026",
+        "bullets": [
+          "Menyelesaikan bootcamp analisis data dengan predikat Distinction (skor 95).",
+          "SQL untuk analisis bisnis, Python (Pandas, NumPy), dan pelaporan dashboard."
+        ]
+      },
+      {
+        "role": "Sertifikasi BNSP — Teknisi Jaringan Komputer Madya",
+        "org": "BNSP · LSP Media Informatika",
+        "period": "2025",
+        "bullets": [
+          "Bidang kompetensi: Network and Infrastructure. Berlaku 3 tahun.",
+          "Pengkabelan terstruktur, segmentasi VLAN, konfigurasi switch, routing statis dan dinamis."
+        ]
+      },
+      {
+        "role": "Mobile Development Cohort",
+        "org": "Bangkit Academy",
+        "period": "2023",
+        "bullets": [
+          "Program pengembangan talenta digital jalur Mobile Development."
+        ]
+      },
+      {
+        "role": "S1 Teknik Informatika",
+        "org": "Universitas Esa Unggul",
+        "period": "2020 – 2024",
+        "bullets": [
+          "IPK 3,90 / 4,00.",
+          "Mata kuliah relevan: Jaringan Komputer, Advanced Computer Networking & Lab, Sistem Operasi, Basis Data Objek Terdistribusi."
+        ]
+      }
+    ]
+  },
+  "projectsDev": {
+    "title": "Proyek Aplikasi",
+    "intro": "Aplikasi internal yang saya rancang, bangun, dan deploy sendiri di PT Indomatsumoto. Semua memakai Laravel REST API + React Native (Expo) + MySQL, dijalankan di Windows Server.",
+    "ui": {
+      "problem": "Masalah",
+      "solution": "Solusi",
+      "cta": "Lihat detail →",
+      "stackLabel": "Stack"
+    },
+    "detailUi": {
+      "back": "← Kembali ke daftar proyek",
+      "summary": "Ringkasan",
+      "role": "Peran Saya",
+      "how": "Cara Kerja Sistem",
+      "features": "Fitur Utama",
+      "architecture": "Arsitektur",
+      "previous": "Aplikasi Sebelumnya",
+      "gallery": "Tangkapan Layar",
+      "photoSoon": "Foto menyusul",
+      "previousShowPhotos": "View More",
+      "previousHidePhotos": "Sembunyikan"
+    },
+    "items": [
+      {
+        "slug": "sidapi",
+        "name": "SiDapi",
+        "tagline": "Cek Sheet Dies + Input LHP dalam satu aplikasi",
+        "image": "",
+        "problem": "Operator dies memakai dua aplikasi terpisah: satu untuk cek sheet kondisi dies sebelum produksi, satu lagi untuk input Laporan Hasil Pemeriksaan (LHP). Data dobel input, sering tidak sinkron, dan susah ditelusuri.",
+        "solution": "Menggabungkan cek-sheet-dies dan input-lhp menjadi satu aplikasi (SiDapi). Satu alur Start Kerja → Cek Atom Dies → Finish Kerja, tanpa input ulang.",
+        "stack": ["Laravel", "REST API", "React Native", "Expo", "MySQL", "Windows Server"],
+        "detail": {
+          "summary": "SiDapi adalah aplikasi Android untuk tim dies yang menyatukan cek sheet dies dan pelaporan produksi LHP dalam satu alur tiga mode: Start Kerja, Cek Atom Dies, dan Finish Kerja. Sebelumnya dua fungsi ini dijalankan dua aplikasi terpisah dengan basis data terpisah. Sejak rilis awal, ditambah Cek Kakotora, Batal LHP, dan blokir otomatis untuk dies yang NG.",
+          "role": "Saya merancang skema database gabungan, menulis REST API Laravel, membangun aplikasi React Native, dan men-deploy backend ke Windows Server pada virtual host Apache tersendiri.",
+          "how": [
+            { "title": "Start Kerja", "desc": "Operator scan barcode LHP, ID mesin, dan ID karyawan (PIC). Sistem mengunci LHP ke satu operator dan satu mesin, serta menolak PIC yang masih punya LHP menggantung." },
+            { "title": "Cek Atom Dies", "desc": "Jika part memakai dies, operator scan fisik dies (harus sama dengan dies target LHP) lalu menilai tiap poin OK/NG berdasarkan foto layout dies dan cara cek. Sistem menghitung status OK / OK Catatan / NG dari grade A/B." },
+            { "title": "Cek Kakotora (bersyarat)", "desc": "Muncul hanya kalau part + proses punya master Kakotora. Poin cek ditarik per part dan proses, dan hasilnya wajib tercatat sebelum Finish." },
+            { "title": "Finish Kerja", "desc": "Data LHP, mesin, dan PIC terisi otomatis. Operator mengisi qty OK, rincian NG, dan rincian Loss Time. Finish ditolak kalau dies (atau Kakotora) belum dicek." },
+            { "title": "Sinkron ke server", "desc": "Data tersimpan di MySQL; rencana LHP ditarik dari database pusat lewat sinkronisasi." }
+          ],
+          "features": [
+            "Satu alur untuk cek sheet dies dan LHP — tanpa input ganda",
+            "Validasi berlapis: LHP duplikat, PIC menggantung, format barcode, dan fisik dies harus sama dengan target",
+            "Foto layout dies (upper/lower) bernomor dan foto cara cek per poin, upload dari kamera atau file dengan crop sebelum disimpan (format BMP)",
+            "Judgement otomatis OK / OK Catatan / NG berbasis grade A/B",
+            "Cek Kakotora bersyarat per part + proses, dengan gate di Finish",
+            "Batal LHP dengan alasan (daftar alasan tumbuh dari input operator) dan audit trail",
+            "Blokir otomatis dies yang NG; dibuka Leader dengan PIN dan catatan perbaikan wajib",
+            "Rincian NG dan Loss Time saat Finish",
+            "Sinkronisasi rencana LHP dari database pusat"
+          ],
+          "architecture": [
+            { "label": "Backend", "value": "Laravel REST API — terhubung ke 3 database (dies, LHP, dan pusat)" },
+            { "label": "Mobile", "value": "React Native (Expo), Android" },
+            { "label": "Database", "value": "MySQL (dies + LHP lokal, database pusat read-only)" },
+            { "label": "Deploy", "value": "Windows Server + Apache virtual host" }
+          ],
+          "previous": {
+            "body": "SiDapi menggantikan dua aplikasi lama yang berjalan sendiri-sendiri:",
+            "apps": [
+              {
+                "name": "cek-sheet-dies",
+                "desc": "Aplikasi pemeriksaan kondisi dies sebelum produksi. Datanya terpisah dari pelaporan.",
+                "gallery": [
+                  { "src": "/images/developer/cek-sheet-dies-old-scan-layout.png", "caption": "Scan barcode LHP & ID dies, plus foto layout dies (upper/lower) bernomor titik cek" },
+                  { "src": "/images/developer/cek-sheet-dies-old-judgement-ng.png", "caption": "Popup hasil judgement per part dengan daftar item NG" }
+                ]
+              },
+              {
+                "name": "input-lhp",
+                "desc": "Aplikasi input Laporan Hasil Pemeriksaan. Operator harus mengetik ulang data yang sudah ada di cek sheet.",
+                "gallery": [
+                  { "src": "/images/developer/monitoring-lhp-old-start.png", "caption": "Aplikasi \"Monitoring LHP\": Start Kerja — scan barcode LHP, ID mesin, dan ID karyawan" },
+                  { "src": "/images/developer/monitoring-lhp-old-finish-rincian.png", "caption": "Finish Kerja: rincian NG dan Loss Time" }
+                ]
+              }
+            ]
+          },
+          "gallery": [
+            {
+              "title": "1. Start Kerja",
+              "desc": "Mulai pekerjaan: mengunci penugasan LHP ke satu operator dan satu mesin kerja.",
+              "items": [
+                { "src": "/images/developer/sidapi-tab-start-kosong.png", "caption": "Tab utama SiDapi Mobile: Start Kerja / Cek Atom Dies / Finish Kerja" },
+                { "src": "/images/developer/sidapi-start-terisi.png", "caption": "Scan barcode LHP, ID mesin, dan ID karyawan (PIC)" },
+                { "src": "/images/developer/sidapi-start-notif-berhasil.png", "caption": "Notifikasi berhasil start kerja, mengarahkan operator ke Cek Atom Dies" }
+              ]
+            },
+            {
+              "title": "2. Cek Atom Dies",
+              "desc": "Pengecekan dies, wajib dilakukan sebelum part dianggap selesai kalau part memakai dies.",
+              "items": [
+                { "src": "/images/developer/sidapi-cek-scan-fisik-dies.png", "caption": "Scan fisik ID dies, tervalidasi otomatis terhadap target LHP" },
+                { "src": "/images/developer/sidapi-cek-visual-layout-dies.png", "caption": "Part info dan foto layout dies (upper/lower) bernomor titik cek" },
+                { "src": "/images/developer/sidapi-cek-poin-grade.png", "caption": "Poin pengecekan dies dengan penilaian grade per item" }
+              ]
+            },
+            {
+              "title": "3. Finish Kerja",
+              "desc": "Menyelesaikan pekerjaan: melaporkan hasil produksi dan downtime mesin ke server pusat.",
+              "items": [
+                { "src": "/images/developer/sidapi-finish-data-otomatis.png", "caption": "Data LHP, mesin, PIC, dan dies terisi otomatis dari fase Start" },
+                { "src": "/images/developer/sidapi-finish-rincian-ng-losstime.png", "caption": "Input qty OK, rincian NG, dan rincian Loss Time — fitur khusus SiDapi" },
+                { "src": "/images/developer/sidapi-finish-notif-selesai.png", "caption": "Notifikasi LHP selesai, data terkirim ke server" }
+              ]
+            },
+            {
+              "title": "4. Cek Kakotora (Update)",
+              "desc": "Mode bersyarat di antara Cek Atom Dies dan Finish Kerja, muncul kalau part + proses punya master Kakotora.",
+              "items": [
+                { "src": "", "caption": "Redirect otomatis ke mode Cek Kakotora setelah Start Kerja" },
+                { "src": "", "caption": "Poin cek Kakotora dengan gambar referensi dan input nilai" },
+                { "src": "", "caption": "Finish ditolak: LHP belum dicek Kakotora" }
+              ]
+            },
+            {
+              "title": "5. Batal LHP (Update)",
+              "desc": "Operator bisa membatalkan LHP (salah scan atau part diganti); jejaknya tetap dicatat.",
+              "items": [
+                { "src": "", "caption": "Tombol Batal dan popup scan barcode LHP" },
+                { "src": "", "caption": "Pilih atau ketik alasan batal (daftar alasan tumbuh dari input operator)" }
+              ]
+            },
+            {
+              "title": "6. Blokir & Buka Blokir Dies (Update)",
+              "desc": "Dies yang hasil Cek Atom-nya NG diblokir otomatis; hanya Leader yang bisa membuka setelah mengisi catatan perbaikan.",
+              "items": [
+                { "src": "", "caption": "Pesan scan ditolak: dies sedang diblokir (NG)" },
+                { "src": "", "caption": "Menu Buka Blokir (Leader): daftar dies diblokir, catatan perbaikan, dan PIN" }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "slug": "sijaq",
+        "name": "SijaQ",
+        "tagline": "Cek Sheet Jig + Input LHQ dalam satu aplikasi",
+        "image": "",
+        "problem": "Sama seperti tim dies, tim quality memakai dua aplikasi terpisah untuk cek sheet jig dan input Laporan Hasil Quality (LHQ). Alurnya lambat dan data tidak konsisten antar aplikasi.",
+        "solution": "Menggabungkan cek-sheet-jig dan input-lhq menjadi satu aplikasi (SijaQ) dengan alur tunggal dari pemeriksaan jig sampai laporan quality.",
+        "stack": ["Laravel", "REST API", "React Native", "Expo", "MySQL", "Windows Server"],
+        "detail": {
+          "summary": "SijaQ menyatukan pemeriksaan jig (cek sheet) dan pelaporan hasil quality (LHQ) untuk tim QC dalam alur tiga mode: Start Kerja, Cek Atom Jig, dan Finish Kerja. Polanya kembar dengan SiDapi tetapi untuk domain jig dan quality, dan kini dilengkapi blokir jig otomatis serta menu Leader untuk buka blokir dan tambah master.",
+          "role": "Saya menyusun skema gabungan, menulis REST API Laravel, membangun aplikasi React Native, dan mengurus deployment di Windows Server.",
+          "how": [
+            { "title": "Start Kerja", "desc": "Operator scan barcode LHQ, ID meja, dan ID karyawan (PIC). LHQ terkunci ke satu operator dan satu meja kerja." },
+            { "title": "Cek Atom Jig", "desc": "Operator scan fisik jig (harus sama dengan jig target LHQ) lalu menilai checklist OK/NG per poin. Kalau jig yang sama baru dicek operator yang sama dalam 1 jam terakhir, hasil cek disalin otomatis." },
+            { "title": "Laporan grade & blokir", "desc": "Jika ada poin NG, muncul laporan grade untuk menentukan NG fatal atau masih wajar. Kalau status akhir NG, LHQ dibatalkan otomatis dan jig diblokir." },
+            { "title": "Finish Kerja", "desc": "PIC dan meja terisi otomatis. Operator mengisi qty OK dan rincian NG. Finish ditolak kalau jig belum dicek." },
+            { "title": "Sinkron ke server", "desc": "Rencana LHQ ditarik dari database pusat; hasil tersimpan di MySQL." }
+          ],
+          "features": [
+            "Alur tunggal Start Kerja → Cek Atom Jig → Finish Kerja",
+            "Validasi berlapis: LHQ duplikat, PIC menggantung, format ID karyawan, dan fisik jig harus sama dengan target",
+            "Auto-skip cek jig kalau jig yang sama sudah dicek operator yang sama dalam 1 jam terakhir",
+            "Judgement berbasis grade dengan laporan NG fatal vs wajar",
+            "Blokir jig otomatis saat judgement NG; dibuka Leader dengan PIN dan catatan perbaikan wajib (bisa lebih dari satu catatan)",
+            "Menu Leader: Buka Blokir dan Tambah Master (jig baru atau poin cek baru, foto dari kamera atau file dengan crop sebelum disimpan)",
+            "Batal LHQ dengan alasan dan audit trail",
+            "Rincian NG saat Finish"
+          ],
+          "architecture": [
+            { "label": "Backend", "value": "Laravel REST API" },
+            { "label": "Mobile", "value": "React Native (Expo), Android" },
+            { "label": "Database", "value": "MySQL" },
+            { "label": "Deploy", "value": "Windows Server + Apache virtual host" }
+          ],
+          "previous": {
+            "body": "SijaQ menggantikan dua aplikasi lama:",
+            "apps": [
+              {
+                "name": "cek-sheet-jig",
+                "desc": "Aplikasi pemeriksaan kondisi jig. Data terpisah dari laporan quality.",
+                "gallery": [
+                  { "src": "/images/developer/cek-sheet-jig-old-scan.png", "caption": "Scan barcode LHQ & ID jig, tervalidasi terhadap target" },
+                  { "src": "/images/developer/cek-sheet-jig-old-judgement-ng.png", "caption": "Popup hasil judgement per part dengan daftar item NG" }
+                ]
+              },
+              {
+                "name": "input-lhq",
+                "desc": "Aplikasi input Laporan Hasil Quality. Data cek sheet harus diketik ulang.",
+                "gallery": [
+                  { "src": "/images/developer/monitoring-lhq-old-start.png", "caption": "Aplikasi \"Monitoring LHQ\": Start Kerja — scan barcode LHQ, ID meja, dan ID karyawan" },
+                  { "src": "/images/developer/monitoring-lhq-old-pilih-ng.png", "caption": "Finish Kerja: popup pilih jenis komponen NG" }
+                ]
+              }
+            ]
+          },
+          "gallery": [
+            {
+              "title": "1. Start Kerja",
+              "desc": "Mulai pekerjaan: mengunci penugasan LHQ ke satu operator, satu meja kerja.",
+              "items": [
+                { "src": "/images/developer/sijaq-tab-start-kosong.png", "caption": "Tab utama SijaQ Mobile: Start Kerja / Cek Atom Jig / Finish Kerja" },
+                { "src": "/images/developer/sijaq-start-scan-barcode.png", "caption": "Scan barcode LHQ menarik Part No & Part Name otomatis, lalu scan ID meja dan ID karyawan" },
+                { "src": "/images/developer/sijaq-start-notif-berhasil.png", "caption": "Notifikasi berhasil start kerja, mengarahkan operator maintenance jig dulu" }
+              ]
+            },
+            {
+              "title": "2. Cek Atom Jig",
+              "desc": "Maintenance jig, wajib dilakukan sebelum part dianggap selesai.",
+              "items": [
+                { "src": "/images/developer/sijaq-cek-scan-fisik-jig.png", "caption": "Scan fisik ID jig, tervalidasi otomatis terhadap target" },
+                { "src": "/images/developer/sijaq-cek-proses-visual-grade.png", "caption": "Proses visual pemeriksaan jig dengan penilaian grade per item" }
+              ]
+            },
+            {
+              "title": "3. Finish Kerja",
+              "desc": "Menyelesaikan pekerjaan: menyimpan hasil record ke server pusat.",
+              "items": [
+                { "src": "/images/developer/sijaq-finish-akses-ditolak.png", "caption": "Validasi: akses finish kerja ditolak kalau maintenance jig belum dilakukan" },
+                { "src": "/images/developer/sijaq-finish-pilih-jenis-ng.png", "caption": "Popup pilih jenis komponen NG (Appearance / Dimensi / Fungsi)" },
+                { "src": "/images/developer/sijaq-finish-input-hasil.png", "caption": "Input qty OK dan rincian NG sebelum konfirmasi" }
+              ]
+            },
+            {
+              "title": "4. Blokir & Buka Blokir Jig (Leader)",
+              "desc": "Jig yang judgement-nya NG diblokir otomatis; Leader membuka blokir dengan PIN dan catatan perbaikan.",
+              "items": [
+                { "src": "", "caption": "Pesan scan ditolak: jig sedang diblokir (NG)" },
+                { "src": "", "caption": "Menu Leader: daftar jig diblokir (bisa di-scroll), catatan perbaikan, dan input PIN" }
+              ]
+            },
+            {
+              "title": "5. Tambah Master (Leader)",
+              "desc": "Leader menambah jig baru atau poin cek baru langsung dari aplikasi.",
+              "items": [
+                { "src": "", "caption": "Pilih jig existing atau jig baru — poin cek yang sudah ada tampil lengkap" },
+                { "src": "", "caption": "Tambah poin cek dengan foto (kamera atau file) dan jenis cek Visual / Kelengkapan / Fungsi" }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "slug": "ata",
+        "name": "ATA",
+        "tagline": "Inspeksi caliper preventif — pengganti program Access lama",
+        "image": "",
+        "problem": "Inspeksi caliper preventif dicatat lewat program Microsoft Access lama (InputDataCS.accdb) yang hanya jalan di satu PC, rawan korup, dan tidak bisa dipakai bersama-sama. Beberapa database berdiri sendiri tanpa sinkronisasi.",
+        "solution": "Menulis ulang seluruh program Access menjadi backend Laravel + aplikasi mobile, dengan sinkronisasi data antar beberapa database sehingga inspeksi bisa dilakukan dari lapangan dan datanya konsisten.",
+        "stack": ["Laravel", "REST API", "React Native", "Expo", "MySQL", "Windows Server"],
+        "detail": {
+          "summary": "ATA adalah sistem inspeksi caliper preventif yang menggantikan program Microsoft Access InputDataCS.accdb. Logika lama dipetakan ulang ke REST API dan aplikasi mobile, plus mekanisme sinkronisasi antar database yang sebelumnya tidak saling terhubung.",
+          "role": "Saya membedah struktur dan alur InputDataCS.accdb, merancang skema MySQL baru, menulis REST API Laravel beserta proses sinkronisasi, dan membangun aplikasi mobile untuk inspeksi di lapangan.",
+          "how": [
+            { "title": "Petakan program lama", "desc": "Tabel, query, dan form InputDataCS.accdb dianalisis untuk memahami aturan inspeksi caliper." },
+            { "title": "Scan LHP & pilih tahap", "desc": "Sistem menarik part dan proses dari rencana kerja, lalu operator memilih tahap Awal, Tengah, atau Akhir. Tahap wajib berurutan dan tidak boleh dobel untuk LHP yang sama." },
+            { "title": "Ukur & isi nilai", "desc": "Tiap titik ukur diisi 3 kali (Value 1/2/3), manual atau langsung dari caliper wireless (Mitutoyo U-Wave lewat Bluetooth). Format angka divalidasi dan tiap nilai dibandingkan dengan batas toleransi (Std, Max, Min)." },
+            { "title": "Simpan & sinkronisasi", "desc": "Seluruh titik cek disimpan sekaligus (atomic) ke server pusat dengan kunci ID2 yang cocok dengan data lama. Master cek dan gambar part disinkronkan dari pusat." }
+          ],
+          "features": [
+            "Menggantikan program Access single-PC dengan sistem multi-user",
+            "Input nilai manual atau dari caliper wireless (Mitutoyo U-Wave), format angka divalidasi (maks. 2 desimal)",
+            "Tahap Awal → Tengah → Akhir wajib berurutan dan tidak bisa disimpan dua kali per LHP",
+            "Status OK/NG otomatis terhadap batas toleransi (Std, Max, Min)",
+            "Sinkronisasi master cek dan gambar part dari database pusat",
+            "Simpan atomic ke server pusat, kompatibel dengan data lama (ID2)"
+          ],
+          "architecture": [
+            { "label": "Backend", "value": "Laravel REST API + proses sinkronisasi" },
+            { "label": "Mobile", "value": "React Native (Expo), Android" },
+            { "label": "Database", "value": "MySQL (beberapa sumber, disinkronkan)" },
+            { "label": "Deploy", "value": "Windows Server + Apache virtual host" }
+          ],
+          "previous": {
+            "body": "ATA menggantikan satu program desktop lama:",
+            "apps": [
+              { "name": "InputDataCS.accdb", "desc": "Program Microsoft Access untuk input data inspeksi caliper. Jalan di satu PC, sulit dipakai bersama, dan datanya tidak sinkron dengan sistem lain." }
+            ]
+          },
+          "gallery": [
+            {
+              "title": "1. Pilih Tahap Cek",
+              "desc": "Mulai inspeksi preventif: menentukan part, proses, dan tahap waktu cek (Awal/Tengah/Akhir) sebelum isi nilai.",
+              "items": [
+                { "src": "/images/developer/ata-pilih-tahap-scan.png", "caption": "Scan barcode No LHP menarik Part No & Part Name otomatis, lalu pilih shift dan tahap waktu cek" }
+              ]
+            },
+            {
+              "title": "2. Isi Nilai Pengukuran",
+              "desc": "Tiap titik ukur diisi 3 kali pengambilan (Value 1/2/3), dengan validasi otomatis terhadap batas toleransi (Std, Max, Min).",
+              "items": [
+                { "src": "/images/developer/ata-nilai-menunggu.png", "caption": "Poin pengecekan menunggu input — tiap titik tampilkan Std, Max, Min" },
+                { "src": "/images/developer/ata-nilai-ok.png", "caption": "Ketiga value terisi dan lolos toleransi — status OK" },
+                { "src": "/images/developer/ata-nilai-ng.png", "caption": "Value di luar batas toleransi otomatis ditandai NG" }
+              ]
+            },
+            {
+              "title": "3. Simpan Inspeksi",
+              "desc": "Data dikirim single-write ke server pusat, atomic per batch — kalau satu poin gagal, semua rollback.",
+              "items": [
+                { "src": "", "caption": "Konfirmasi simpan data inspeksi ATA ke server pusat" },
+                { "src": "", "caption": "Notifikasi status sukses atau gagal" }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "slug": "vica",
+        "name": "VICA",
+        "tagline": "Katalog part + pencatatan keluar-masuk box BIMA",
+        "image": "",
+        "problem": "Katalog part dan pergerakan box BIMA (keluar-masuk) dicatat manual, sehingga stok dan lokasi box sering tidak akurat.",
+        "solution": "Aplikasi katalog part terpusat sekaligus pencatatan transaksi keluar-masuk box BIMA, sehingga posisi dan jumlah box selalu terlacak.",
+        "stack": ["Laravel", "REST API", "React Native", "Expo", "MySQL", "Windows Server"],
+        "detail": {
+          "summary": "VICA memverifikasi kecocokan Item Card dengan Label Part, menyediakan katalog part berfoto, dan — bersama BIMA — mencatat keluar-masuk box. Mendukung beberapa konsumen (Yamaha dan Suzuki) dengan aturan barcode masing-masing, sehingga tim gudang dan produksi punya satu sumber data yang sama.",
+          "role": "Saya merancang skema katalog dan transaksi, menulis REST API Laravel, dan membangun aplikasi mobile untuk pencatatan di area gudang.",
+          "how": [
+            { "title": "Pilih konsumen & metode", "desc": "Operator memilih konsumen (Yamaha atau Suzuki) agar aturan pembacaan barcode yang sesuai dipakai, lalu memilih scan Item Card atau Label Part." },
+            { "title": "Scan Item Card & Label Part", "desc": "Barcode Item Card dan QR Label Part dicocokkan. Sistem menghitung label yang sudah discan (bisa dilanjutkan) dan menolak label duplikat." },
+            { "title": "Isi ID Box & simpan", "desc": "Status OK memerlukan ID Box; label NG dicatat terpisah dan diverifikasi Leader." },
+            { "title": "Katalog part", "desc": "Scan part number untuk melihat foto referensi dan part similar supaya tidak salah pilih. Leader bisa menambah part baru, tapi divalidasi dulu ke BOM (level1) — Part Name dan Konsumen auto-terisi dari sana, foto bisa di-crop sebelum disimpan." },
+            { "title": "Catat box BIMA", "desc": "Box dicatat masuk dan keluar per sesi; jumlah box dihitung real-time dan histori pergerakan tersimpan." }
+          ],
+          "features": [
+            "Verifikasi Item Card dan Label Part dengan anti-duplikat",
+            "Logic pembacaan barcode terpisah per konsumen lewat satu file dispatcher: Yamaha pakai barcode 1D, Suzuki pakai QR code dengan dua format (APT.SIM/GPT.SIM) yang posisi part number-nya beda",
+            "Suzuki 4W-TB2 dan Suzuki Cikarang konsumen terpisah (data tidak tercampur); label part Suzuki yang cuma 11 digit otomatis dirapikan jadi 15 digit biar cocok dengan Item Card",
+            "Katalog part terpusat dengan foto referensi dan part similar (mis. sisi kiri/kanan)",
+            "Tambah Katalog divalidasi ke BOM (level1): part baru wajib terdaftar dulu di BOM; foto bisa di-crop dan ditimpa ulang saat difoto lagi",
+            "Hitung label terscan dengan dukungan lanjut sesi (resume)",
+            "Pencatatan keluar-masuk box BIMA dengan histori pergerakan",
+            "Pesan error spesifik sesuai penyebab (gagal konek server vs master part belum terdaftar di BOM)",
+            "PIN Leader disimpan di file konfigurasi terpisah dan bisa diganti tanpa ubah kode; popup \"sedang dalam pengembangan\" untuk konsumen yang logicnya belum ada (mis. SAI)",
+            "Di-rollout (yokotenkai) ke perusahaan satu grup sebagai VICA IMUR — konfigurasi lewat .env, package Android terpisah"
+          ],
+          "architecture": [
+            { "label": "Backend", "value": "Laravel REST API" },
+            { "label": "Mobile", "value": "React Native (Expo), Android" },
+            { "label": "Database", "value": "MySQL, plus koneksi read-only ke database BOM untuk validasi part baru" },
+            { "label": "Deploy", "value": "Windows Server + Apache virtual host" }
+          ],
+          "gallery": [
+            {
+              "title": "1. Scan Item Card & Label Part",
+              "desc": "Mengunci satu Item Card ke satu set Label Part yang benar, operator scan langsung di lapangan.",
+              "items": [
+                { "src": "/images/developer/vica-scan-label-fisik.png", "caption": "Scan barcode 1D di label fisik langsung dari lapangan" },
+                { "src": "/images/developer/vica-scan-qr-label.png", "caption": "Scan QR code di label part" },
+                { "src": "/images/developer/vica-form-item-card.png", "caption": "Form Item Card, ID Box, dan Label Part — hasil scan OK dengan foto part & part similar" },
+                { "src": "/images/developer/vica-konfirmasi-simpan.png", "caption": "Konfirmasi simpan kalau masih ada label part yang belum di-scan" }
+              ]
+            },
+            {
+              "title": "2. Cek Katalog Part & Box Masuk/Keluar",
+              "desc": "Bantu operator kenali part fisik lewat foto referensi, dan pilih metode verifikasi.",
+              "items": [
+                { "src": "/images/developer/vica-pilih-menu.png", "caption": "Menu utama VICA: View Katalog / Verifikasi Item Card" },
+                { "src": "/images/developer/vica-pilih-metode-cek.png", "caption": "Pilih metode cek: scan barcode Item Card atau Label Part" },
+                { "src": "/images/developer/vica-katalog-part.png", "caption": "Katalog part: nomor part, nama komponen, dan foto referensi" }
+              ]
+            },
+            {
+              "title": "3. Multi-Konsumen & Tambah Katalog (Update)",
+              "desc": "Beberapa konsumen dengan aturan barcode berbeda, dan Leader bisa menambah part ke katalog.",
+              "items": [
+                { "src": "/images/developer/vica-popup-pilih-konsumen.png", "caption": "Popup pilih konsumen (SAI, SUZUKI 4W-TB2, SUZUKI Cikarang, YIMM PG, YIMM WJ)" },
+                { "src": "/images/developer/vica-suzuki-hasil-scan-ok.png", "caption": "Hasil scan OK untuk Item Card Suzuki — part number Item Card & Label Part cocok" },
+                { "src": "/images/developer/vica-tambah-katalog-form.png", "caption": "Tambah Katalog (Leader): form part number, part name, konsumen, part similar, dan foto" }
+              ]
+            },
+            {
+              "title": "4. Validasi BOM & PIN Leader (Update)",
+              "desc": "Part baru di Tambah Katalog divalidasi dulu ke BOM, dan PIN Leader sekarang bisa diganti dari file konfigurasi terpisah.",
+              "items": [
+                { "src": "/images/developer/vica-bom-ditolak.png", "caption": "Pesan ditolak: part number tidak ditemukan di BOM (level1)" },
+                { "src": "/images/developer/vica-part-sudah-ada-foto.png", "caption": "Part number yang sudah terdaftar: Part Name & Konsumen auto-terisi, foto existing ditampilkan dengan warning bakal ketimpa kalau difoto ulang" },
+                { "src": "/images/developer/vica-konsumen-under-dev.png", "caption": "Popup \"Sedang dalam pengembangan\" saat pilih konsumen yang logicnya belum ada (SAI)" }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "slug": "atom-delivery",
+        "name": "Atom Delivery",
+        "tagline": "Inspeksi armada pra-berangkat dengan checklist 27 item",
+        "image": "",
+        "problem": "Pemeriksaan kendaraan dan kelengkapan dokumen driver sebelum berangkat dilakukan manual di kertas. Dokumen kadaluarsa (SIM/KIR/STNK/APAR) sering lolos, dan hasil checklist susah direkap.",
+        "solution": "Aplikasi inspeksi pra-berangkat: scan nomor polisi untuk menarik data driver dan masa berlaku dokumen, checklist 27 item dengan penilaian OK / OK-Catatan / NG otomatis.",
+        "stack": ["Laravel", "REST API", "React Native", "Expo", "MySQL", "Windows Server"],
+        "detail": {
+          "summary": "Atom Delivery memeriksa kelayakan armada sebelum berangkat: identitas dan dokumen driver, kondisi kendaraan lewat checklist 27 item, dan status akhir yang ditentukan otomatis dari hasil item.",
+          "role": "Saya merancang skema master kendaraan/driver/dokumen, menulis REST API Laravel, dan membangun aplikasi mobile untuk petugas di pos keberangkatan.",
+          "how": [
+            { "title": "Scan No. Polisi", "desc": "Petugas memindai atau mengetik nomor polisi kendaraan." },
+            { "title": "Tampilkan data driver & dokumen", "desc": "Sistem menampilkan data driver serta masa berlaku SIM, KIR, STNK, dan APAR, lengkap dengan penanda jika mendekati atau lewat tanggal." },
+            { "title": "Checklist 27 item", "desc": "Petugas menilai tiap item kondisi kendaraan." },
+            { "title": "Penilaian otomatis", "desc": "Status akhir OK / OK-Catatan / NG dihitung otomatis dari kombinasi hasil item dan status dokumen." }
+          ],
+          "features": [
+            "Scan nomor polisi untuk menarik data driver dan dokumen",
+            "Cek masa berlaku SIM / KIR / STNK / APAR",
+            "Checklist 27 item kondisi kendaraan",
+            "Penilaian OK / OK-Catatan / NG otomatis",
+            "Rekap inspeksi harian per kendaraan"
+          ],
+          "architecture": [
+            { "label": "Backend", "value": "Laravel REST API" },
+            { "label": "Mobile", "value": "React Native (Expo), Android" },
+            { "label": "Database", "value": "MySQL" },
+            { "label": "Deploy", "value": "Windows Server + Apache virtual host" }
+          ],
+          "gallery": [
+            {
+              "title": "1. Input Sesi",
+              "desc": "Validasi kendaraan dan driver sebelum checklist dibuka.",
+              "items": [
+                { "src": "", "caption": "Pilih tanggal pengecekan (dropdown Hari/Bulan/Tahun)" },
+                { "src": "", "caption": "Scan barcode No Polisi, divalidasi ke Master Armada" },
+                { "src": "", "caption": "Info driver & dokumen (SIM/KIR/STNK/APAR), ditandai merah kalau sudah lewat tanggal" },
+                { "src": "", "caption": "Pilih tempat tujuan dari daftar Master Tujuan" }
+              ]
+            },
+            {
+              "title": "2. Cek 27 Poin",
+              "desc": "Checklist armada, tiap poin dinilai OK/NG dengan badge grade A/B.",
+              "items": [
+                { "src": "", "caption": "Checklist 27 poin dengan badge Grade A/B per item" },
+                { "src": "", "caption": "Preview poin yang sudah ditandai NG sebelum submit" }
+              ]
+            },
+            {
+              "title": "3. Judgement",
+              "desc": "Status akhir dihitung otomatis dari kombinasi grade dan hasil OK/NG.",
+              "items": [
+                { "src": "", "caption": "Popup ringkasan poin NG setelah data berhasil disimpan" },
+                { "src": "", "caption": "Status akhir: OK / OK Catatan / NG" }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "slug": "input-lhp-imur",
+        "name": "Input LHP IMUR",
+        "tagline": "Adaptasi aplikasi input LHP untuk perusahaan satu grup (IMUR)",
+        "image": "",
+        "problem": "IMUR, perusahaan satu grup, membutuhkan aplikasi input Laporan Hasil Pemeriksaan yang serupa dengan milik Indomatsumoto, tetapi dengan master data, form, dan alur persetujuan yang berbeda.",
+        "solution": "Mengadaptasi aplikasi input LHP yang sudah ada agar sesuai kebutuhan IMUR: menyesuaikan master data, item pemeriksaan, dan penamaan, tanpa membangun ulang dari nol.",
+        "stack": ["Laravel", "REST API", "React Native", "Expo", "MySQL", "Windows Server"],
+        "detail": {
+          "summary": "Input LHP IMUR adalah versi aplikasi input LHP yang disesuaikan untuk IMUR. Basisnya sama dengan aplikasi LHP Indomatsumoto, dengan penyesuaian pada data master dan alur khusus IMUR.",
+          "role": "Saya memisahkan bagian yang bisa dipakai ulang dari aplikasi LHP, lalu menyesuaikan konfigurasi, master data, dan form untuk IMUR, serta men-deploy instance terpisah.",
+          "how": [
+            { "title": "Pisahkan bagian umum", "desc": "Logika inti input LHP dipisahkan dari data yang spesifik perusahaan." },
+            { "title": "Sesuaikan master data", "desc": "Item pemeriksaan, penamaan, dan referensi diganti sesuai standar IMUR." },
+            { "title": "Instance terpisah", "desc": "Backend dan database IMUR berjalan sebagai instance sendiri di Windows Server." },
+            { "title": "Uji dengan tim IMUR", "desc": "Form dan alur diverifikasi bersama pengguna IMUR sebelum dipakai rutin." }
+          ],
+          "features": [
+            "Basis kode bersama dengan aplikasi LHP Indomatsumoto",
+            "Master data dan item pemeriksaan khas IMUR",
+            "Instance backend dan database terpisah",
+            "Penyesuaian form tanpa membangun ulang"
+          ],
+          "architecture": [
+            { "label": "Backend", "value": "Laravel REST API (instance IMUR)" },
+            { "label": "Mobile", "value": "React Native (Expo), Android" },
+            { "label": "Database", "value": "MySQL (terpisah dari Indomatsumoto)" },
+            { "label": "Deploy", "value": "Windows Server + Apache virtual host" }
+          ],
+          "gallery": [
+            { "src": "", "caption": "Form input LHP versi IMUR" },
+            { "src": "", "caption": "Master data khas IMUR" }
+          ]
+        }
+      }
+    ]
+  },
+  "projectsNetwork": {
+    "title": "Proyek Jaringan & Infrastruktur",
+    "intro": "Jaringan dan infrastruktur di plant PT Indomatsumoto, plus studi kasus dari pelatihan PPKD (VLAN, routing, Mikrotik, firewall).",
+    "ui": { "cta": "Lihat detail →" },
+    "detailUi": {
+      "back": "← Kembali ke daftar proyek jaringan",
+      "summary": "Ringkasan",
+      "details": "Detail Pekerjaan",
+      "tools": "Tools & Teknologi",
+      "gallery": "Tangkapan Layar",
+      "photoSoon": "Foto menyusul"
+    },
+    "items": [
+      {
+        "slug": "lan-plant",
+        "name": "Manajemen Jaringan LAN Plant",
+        "summary": "Merawat jaringan LAN untuk sekitar 40 workstation di pabrik.",
+        "bullets": [
+          "Pengkabelan terstruktur dan IP planning area produksi dan kantor",
+          "Konfigurasi switch dan penanganan gangguan konektivitas",
+          "Peta topologi: Fiber WAN, Cisco Meraki, Router Mikrotik, LTE Huawei, Switch TP-Link",
+          "Dokumentasi port Switch TP-Link 24 port: 15 terpakai, 9 kosong"
+        ],
+        "tools": ["Cabling Terstruktur", "Switch", "IP Planning"],
+        "image": "",
+        "gallery": [
+          { "src": "/images/network/plant-topologi-sekarang.png", "caption": "Topologi jaringan plant saat ini: Fiber WAN ke Fiber Router, Cisco Meraki sebagai titik pusat ke Router Mikrotik, LTE Huawei, dan Switch TP-Link; server aplikasi dan access point di switch." },
+          { "src": "/images/network/plant-port-switch.png", "caption": "Pemakaian port Switch TP-Link 24 port: 15 terpakai (CCTV, server, uplink Meraki, gudang, PPC, office, produksi, mesin, ruang ukur, access point) dan 9 kosong." }
+        ]
+      },
+      {
+        "slug": "windows-server-admin",
+        "name": "Administrasi Windows Server",
+        "summary": "Mengelola Windows Server untuk layanan bersama di plant.",
+        "bullets": [
+          "File dan print sharing untuk tim produksi dan kantor",
+          "Pengaturan hak akses pengguna",
+          "Hosting 12 aplikasi internal pada virtual host Apache terpisah",
+          "Perawatan dan pemantauan agar layanan tetap berjalan"
+        ],
+        "tools": ["Windows Server", "Apache", "File & Print Sharing", "User Access"],
+        "image": "",
+        "gallery": [
+          { "src": "/images/network/windows-server-file-print-sharing.png", "caption": "File Explorer menampilkan folder dan printer (Epson L120) yang di-share lewat jaringan kantor" },
+          { "src": "/images/network/windows-server-user-accounts.png", "caption": "Akun lokal khusus untuk keperluan file sharing di Computer Management" },
+          { "src": "/images/network/windows-server-hak-akses-folder.png", "caption": "Pengaturan hak akses (permission) folder share lewat tab Security" },
+          { "src": "/images/network/windows-server-hosting-virtual-host.png", "caption": "Konfigurasi httpd.conf: tiap aplikasi internal dapat port Apache virtual host tersendiri" }
+        ]
+      },
+      {
+        "slug": "backup-database",
+        "name": "Backup Database Terjadwal",
+        "summary": "Menjadwalkan dan memverifikasi backup database produksi.",
+        "bullets": [
+          "Backup mingguan seluruh database MySQL aplikasi internal",
+          "Verifikasi hasil backup secara berkala",
+          "Prosedur pemulihan yang terdokumentasi"
+        ],
+        "tools": ["MySQL", "Task Scheduler", "Backup & Restore"],
+        "image": "",
+        "gallery": [
+          { "src": "/images/network/backup-database-folder-mingguan.png", "caption": "Folder backup mingguan MySQL di network share, penamaan folder bertanggal (YYYYMMDD)" }
+        ]
+      },
+      {
+        "slug": "it-helpdesk",
+        "name": "IT Helpdesk & First-line Support",
+        "summary": "Dukungan TI lini pertama untuk sekitar 35 dari 40 workstation di plant.",
+        "bullets": [
+          "Troubleshoot masalah hardware, software, dan jaringan",
+          "Pemasangan dan konfigurasi PC serta periferal",
+          "Penanganan gangguan printer dan internet",
+          "Pendampingan pengguna untuk aplikasi internal"
+        ],
+        "tools": ["Troubleshooting", "Hardware", "Printer", "Support Pengguna"],
+        "image": ""
+      },
+      {
+        "slug": "intranet-tablet-operator",
+        "name": "Rancangan Intranet untuk Tablet Operator (Usulan)",
+        "summary": "Presentasi 25 November 2026: tablet operator di area press tidak bisa ke internet, tetapi tetap terhubung ke server aplikasi lokal. Berupa usulan, belum berjalan.",
+        "bullets": [
+          "Pemetaan aplikasi: 11 Android, 1 PWA, dan 15 website tidak butuh internet saat dipakai; 3 website QC masih butuh internet untuk notifikasi keluar",
+          "Bukti: HP berstatus \"No internet\" tetap menampilkan data server, cocok dengan query database",
+          "Usulan: VLAN khusus operator di port access point area press, firewall Allow ke server dan DNS/DHCP lokal, Deny ke internet (Allow di atas Deny). Uji di dua tablet: aplikasi terbuka, internet gagal",
+          "Temuan: satu server menjalankan semua aplikasi dan MySQL. CPU sempat 100% (MySQL 70,8%). Upgrade diajukan setelah beban terbukti",
+          "Dukungan yang diminta dari Indomobil pusat: VLAN dan SSID, firewall, access point tambahan, uji bersama, upgrade server"
+        ],
+        "tools": ["Topologi Jaringan", "VLAN", "Firewall", "Access Point", "Cisco Meraki", "Mikrotik", "Capacity Monitoring"],
+        "image": "",
+        "gallery": [
+          { "src": "/images/network/plant-topologi-sekarang.png", "caption": "Sebelum: topologi jaringan saat ini. Tablet A dan B terhubung lewat access point area press yang menempel ke switch yang sama dengan jaringan kantor." },
+          { "src": "/images/network/plant-topologi-usulan.png", "caption": "Sesudah (usulan): access point area press diarahkan langsung ke server aplikasi lokal, terpisah dari jalur internet." },
+          { "src": "/images/network/plant-port-switch.png", "caption": "Pemakaian port Switch TP-Link; port 22 (kuning) adalah jalur access point tablet operator." },
+          { "src": "/images/network/plant-beban-server.png", "caption": "Spesifikasi server dan Task Manager saat CPU penuh: CPU 100%, MySQL 70,8%, RAM 48%." }
+        ]
+      },
+      {
+        "slug": "ppkd-enterprise-vlan-bgp",
+        "name": "(PPKD) Jaringan Enterprise Multi-VLAN & BGP",
+        "summary": "Studi kasus akhir: jaringan 5 divisi + data center di Packet Tracer dengan VLAN, trunking, BGP, DHCP, DNS, FTP, dan firewall.",
+        "bullets": [
+          "Topologi extended tree: data center + 5 divisi, dengan analisis biaya",
+          "VLAN per divisi, trunk di switch pusat, router-on-a-stick (802.1Q)",
+          "BGP Router Pusat–Router Server, DHCP per divisi, DNS dan FTP",
+          "Firewall memblokir proxy dari divisi Penjualan dan Umum, dibuktikan ping sebelum/sesudah"
+        ],
+        "tools": ["VLAN", "Trunking 802.1Q", "BGP", "DHCP", "Firewall", "Cisco Packet Tracer"],
+        "gallery": [
+          { "src": "/images/network/ppkd-enterprise-topologi.png", "caption": "Topologi extended tree: data center + 5 divisi (Penjualan, Direksi, IT, HRD, Umum) dengan switch per divisi." },
+          { "src": "/images/network/ppkd-enterprise-vlan-penjualan.png", "caption": "Contoh segmen satu divisi: Penjualan di VLAN 320, subnet 200.140.10.0/27." },
+          { "src": "/images/network/ppkd-enterprise-hitung-subnet.png", "caption": "Perhitungan subnet manual untuk data center 90.90.90.0/27: 8 subnet, 30 host per subnet." },
+          { "src": "/images/network/ppkd-enterprise-buat-vlan.png", "caption": "Pembuatan VLAN 110, 172, 271, 291, dan 320 di Switch Pusat." },
+          { "src": "/images/network/ppkd-enterprise-trunk.png", "caption": "Konfigurasi port trunk di Switch Pusat menuju switch tiap divisi dan router." },
+          { "src": "/images/network/ppkd-enterprise-roas-dhcp.png", "caption": "Router-on-a-stick: subinterface dot1Q per VLAN dengan DHCP pool per divisi di Router Pusat." },
+          { "src": "/images/network/ppkd-enterprise-bgp-config.png", "caption": "Konfigurasi BGP di Router Pusat: neighbor Router Server dan network yang diumumkan." },
+          { "src": "/images/network/ppkd-enterprise-tabel-routing.png", "caption": "Tabel routing Router Pusat: rute ke jaringan server dipelajari lewat BGP (kode B)." },
+          { "src": "/images/network/ppkd-enterprise-firewall-rule.png", "caption": "Aturan firewall di Proxy Server: Deny untuk jaringan Penjualan dan Umum, Allow untuk divisi lain." },
+          { "src": "/images/network/ppkd-enterprise-ping-firewall.png", "caption": "Hasil uji ping ke Proxy Server setelah firewall aktif: PC Penjualan dan Umum Failed, divisi lain Successful." }
+        ]
+      },
+      {
+        "slug": "ppkd-gns3-redistribution",
+        "name": "(PPKD) Routing Static, RIPv2, EIGRP, OSPF di GNS3",
+        "summary": "Satu topologi 3 router di GNS3, dikonfigurasi bergantian dengan 4 protokol routing.",
+        "bullets": [
+          "Topologi 3 router dan tabel IP/subnet",
+          "Static → RIPv2 → EIGRP → OSPF pada topologi yang sama",
+          "DHCP per segmen",
+          "Ping lintas router membuktikan tiap protokol bekerja"
+        ],
+        "tools": ["Static Routing", "RIPv2", "EIGRP", "OSPF", "GNS3", "Cisco IOS"],
+        "gallery": [
+          { "src": "/images/network/ppkd-gns3-topologi.png", "caption": "Topologi 3 router di GNS3 dengan link serial 10.10.10.0/30 dan 10.10.20.0/30, serta segmen LAN 192.168.1.0, 2.0, dan 3.0 /24." },
+          { "src": "/images/network/ppkd-gns3-static-route.png", "caption": "Routing Static: tabel routing R1 dengan rute S ke segmen 192.168.2.0 dan 192.168.3.0." },
+          { "src": "/images/network/ppkd-gns3-rip-route.png", "caption": "RIPv2: tabel routing R1, rute dipelajari otomatis (kode R, AD 120)." },
+          { "src": "/images/network/ppkd-gns3-rip-ping.png", "caption": "Uji ping PC1 ke 192.168.3.1 berhasil setelah RIPv2 aktif." },
+          { "src": "/images/network/ppkd-gns3-eigrp-route.png", "caption": "EIGRP: tabel routing R1 dengan rute D (AD 90)." },
+          { "src": "/images/network/ppkd-gns3-eigrp-ping.png", "caption": "Uji ping PC1 ke 192.168.3.1 berhasil setelah EIGRP aktif." },
+          { "src": "/images/network/ppkd-gns3-ospf-route.png", "caption": "OSPF: tabel routing R1 dengan rute O (AD 110)." },
+          { "src": "/images/network/ppkd-gns3-ospf-ping.png", "caption": "Uji ping PC1 ke 192.168.3.1 berhasil setelah OSPF aktif." }
+        ]
+      },
+      {
+        "slug": "ppkd-wan-bgp-firewall",
+        "name": "(PPKD) WAN 4 Router dengan BGP & Firewall",
+        "summary": "Ujian praktik: 4 router lewat link serial, BGP antar router, lalu firewall yang dibuktikan dengan ping sebelum/sesudah.",
+        "bullets": [
+          "Topologi WAN: server, Cloud, DSL Modem, Router A–D",
+          "BGP di semua router",
+          "Firewall memblokir ping ke proxy server (uji sebelum/sesudah)",
+          "Daftar perangkat dan estimasi biaya"
+        ],
+        "tools": ["BGP", "WAN Serial Link", "Cloud/DSL Modem", "Firewall", "Cisco Packet Tracer"],
+        "gallery": [
+          { "src": "/images/network/ppkd-wan-topologi.png", "caption": "Topologi WAN: server, Cloud, DSL Modem, dan Router A–D dengan switch dan PC tiap gedung." },
+          { "src": "/images/network/ppkd-wan-route-a.png", "caption": "Tabel routing Router A: rute ke jaringan router lain dipelajari lewat BGP (kode B)." },
+          { "src": "/images/network/ppkd-wan-route-b.png", "caption": "Tabel routing Router B." },
+          { "src": "/images/network/ppkd-wan-route-c.png", "caption": "Tabel routing Router C." },
+          { "src": "/images/network/ppkd-wan-bgp-config.png", "caption": "Konfigurasi BGP di Router B: neighbor 10.10.10.1 (AS 100) dan 20.20.20.2 (AS 130), status neighbor Up." },
+          { "src": "/images/network/ppkd-wan-ping-sebelum.png", "caption": "Uji ping ke server sebelum firewall: semua Successful." },
+          { "src": "/images/network/ppkd-wan-ping-sesudah.png", "caption": "Uji ping ke server sesudah firewall: PC A1 dan A2 Failed." }
+        ]
+      },
+      {
+        "slug": "ppkd-mikrotik-hotspot",
+        "name": "(PPKD) Mikrotik: Hotspot, Filtering & Bandwidth",
+        "summary": "Tugas kelompok FAAV (Fauzan Nabiltaqi, Alvin Ramdhani, Muhammad Ammar, dan saya): RouterOS dari nol sampai hotspot voucher.",
+        "bullets": [
+          "Dasar CLI: interface, IP, DHCP client dan server",
+          "Blokir konten lewat Firewall Filter, Web Proxy, dan Layer 7",
+          "Batas kecepatan per klien lewat Queue",
+          "Hotspot dan voucher lewat Mikhmon"
+        ],
+        "tools": ["Mikrotik RouterOS", "Hotspot", "Firewall Filter", "Web Proxy", "Layer 7 Protocol", "Queue / Bandwidth", "Mikhmon"],
+        "gallery": [
+          { "src": "/images/network/ppkd-mikrotik-interface.png", "caption": "Penamaan interface RouterOS per anggota kelompok (ether1-isp, ether2-ammar, ether3-vinsen, dst)." },
+          { "src": "/images/network/ppkd-mikrotik-dhcp.png", "caption": "Wizard DHCP Server: rentang IP 192.130.20.2–254 untuk klien." },
+          { "src": "/images/network/ppkd-mikrotik-ping.png", "caption": "Uji ping dari terminal RouterOS: 6 terkirim, 6 diterima, 0% loss." },
+          { "src": "/images/network/ppkd-mikrotik-filter-rule.png", "caption": "Firewall Filter Rule: blokir berdasarkan Dst. Address pada chain forward." },
+          { "src": "/images/network/ppkd-mikrotik-filter-hasil.png", "caption": "Hasil Filter Rule: situs target tidak bisa dibuka dari klien (This site can't be reached)." },
+          { "src": "/images/network/ppkd-mikrotik-l7.png", "caption": "Layer 7 Protocol: pola regex untuk mengenali nama domain yang diblokir." },
+          { "src": "/images/network/ppkd-mikrotik-l7-sebelum.jpg", "caption": "Sebelum aturan Layer 7: situs bisa dibuka normal." },
+          { "src": "/images/network/ppkd-mikrotik-l7-sesudah.png", "caption": "Sesudah aturan Layer 7: koneksi di-reset." },
+          { "src": "/images/network/ppkd-mikrotik-queue.png", "caption": "Simple Queue per klien: batas upload/download 5M per interface." },
+          { "src": "/images/network/ppkd-mikrotik-speed-sebelum.jpg", "caption": "Speedtest sebelum limit: sekitar 44 Mbps download." },
+          { "src": "/images/network/ppkd-mikrotik-speed-sesudah.jpg", "caption": "Speedtest sesudah limit: sekitar 4,96 Mbps download." },
+          { "src": "/images/network/ppkd-mikrotik-wlan-mode.png", "caption": "Wireless: mode interface diset ke ap bridge." },
+          { "src": "/images/network/ppkd-mikrotik-security-profile.png", "caption": "Security profile untuk wireless hotspot." },
+          { "src": "/images/network/ppkd-mikrotik-hotspot-setup.png", "caption": "Wizard Hotspot Setup: pengisian DNS name hotspot server." },
+          { "src": "/images/network/ppkd-mikrotik-mikhmon-login.jpg", "caption": "Halaman login Mikhmon untuk mengelola hotspot dan voucher." },
+          { "src": "/images/network/ppkd-mikrotik-generate-voucher.png", "caption": "Form Generate voucher di Mikhmon: jumlah, mode user, panjang nama, dan profil 1 menit." }
+        ]
+      },
+      {
+        "slug": "ppkd-firewall-protokol",
+        "name": "(PPKD) Aturan Firewall per Protokol: IP, ICMP, TCP, UDP",
+        "summary": "Laporan 2 Juni 2025: perilaku firewall berbeda per protokol, diuji dengan ping, browser, dan nslookup.",
+        "bullets": [
+          "IP: Deny memutus komunikasi IP itu; Allow harus mencakup semua IP yang diizinkan",
+          "ICMP: Deny memblokir ping dan web; Allow hanya membuka ping",
+          "TCP: port 80 Allow dan 443 Deny membuat HTTP terbuka, HTTPS timeout",
+          "UDP: Deny port 53 membuat nslookup gagal (Host Name Unresolved)"
+        ],
+        "tools": ["Firewall", "ICMP", "TCP/UDP", "DNS", "Cisco Packet Tracer"],
+        "gallery": [
+          { "src": "/images/network/ppkd-fw-topologi.png", "caption": "Topologi: satu server dengan firewall dan 3 PC lewat switch, semua memakai DHCP." },
+          { "src": "/images/network/ppkd-fw-ip-rule.png", "caption": "Aturan firewall berdasarkan IP: Deny untuk 190.160.10.1, Allow untuk IP lainnya." },
+          { "src": "/images/network/ppkd-fw-tcp-rule.png", "caption": "Aturan berdasarkan protokol: ICMP Deny/Allow per IP, TCP port 80 Allow, TCP port 443 Deny." },
+          { "src": "/images/network/ppkd-fw-http-ok.png", "caption": "HTTP (port 80) diizinkan: halaman web terbuka." },
+          { "src": "/images/network/ppkd-fw-https-blocked.png", "caption": "HTTPS (port 443) di-deny: browser menampilkan Request Timeout." },
+          { "src": "/images/network/ppkd-fw-nslookup-ok.png", "caption": "Sebelum aturan UDP: nslookup test.com berhasil dijawab 190.160.10.100." },
+          { "src": "/images/network/ppkd-fw-udp-rule.png", "caption": "Aturan UDP: Deny pada local port 53 (DNS)." },
+          { "src": "/images/network/ppkd-fw-dns-blocked.png", "caption": "Sesudah aturan UDP: browser menampilkan Host Name Unresolved." }
+        ]
+      },
+      {
+        "slug": "ppkd-vlan-server-troubleshooting",
+        "name": "(PPKD) Inter-VLAN, DHCP, DNS, Email & FTP: Troubleshooting Trunk",
+        "summary": "Multilayer switch, 2 switch akses, server web/DHCP/DNS/email, dan file server FTP. Masalah nyata: PC dapat IP tetapi hanya bisa ping di VLAN yang sama.",
+        "bullets": [
+          "Topologi: multilayer switch, 2 switch akses, VLAN 10 dan 20",
+          "DHCP, DNS (jaringan.com), dan email di server yang sama; beda server memicu \"server not found\"",
+          "Masalah: ping hanya di VLAN yang sama. Perbaikan: cek trunk dan VLAN di semua switch, uji ulang sampai Successful",
+          "Masalah lain: sebagian PC dapat IP acak karena DHCP server kedua belum menyala",
+          "Uji akhir: email dan transfer file FTP antar PC"
+        ],
+        "tools": ["VLAN", "Trunking", "Multilayer Switch", "DHCP", "DNS", "Email", "FTP", "Cisco Packet Tracer"],
+        "gallery": [
+          { "src": "/images/network/ppkd-vs-topologi.png", "caption": "Topologi: multilayer switch, 2 switch akses, server web/DHCP/DNS/email, file server (FTP), dan PC di VLAN 10 dan 20." },
+          { "src": "/images/network/ppkd-vs-multilayer.png", "caption": "Konfigurasi multilayer switch: VLAN 10 dan 20, interface VLAN, trunk dot1q, dan ip routing." },
+          { "src": "/images/network/ppkd-vs-switch-vlan.png", "caption": "Konfigurasi switch akses: VLAN jarkom (10) dan ppkd (20) beserta pembagian port." },
+          { "src": "/images/network/ppkd-vs-dhcp.png", "caption": "Service DHCP di server: pool, default gateway, dan DNS server." },
+          { "src": "/images/network/ppkd-vs-dns.png", "caption": "Service DNS: record jaringan.com mengarah ke IP server." },
+          { "src": "/images/network/ppkd-vs-ping.png", "caption": "Hasil uji ping (PDU) antar PC dan server: Successful." },
+          { "src": "/images/network/ppkd-vs-email.png", "caption": "Konfigurasi email di PC: domain dan mail server disamakan dengan DNS dan server yang dibuat." },
+          { "src": "/images/network/ppkd-vs-ftp.png", "caption": "Service FTP di file server: akun user dan hak akses untuk transfer file." }
+        ]
+      }
+    ]
+  },
+  "contact": {
+    "title": "Kontak",
+    "intro": "Terbuka untuk peluang di IT Development dan Network Engineering mulai 2026. Silakan hubungi lewat kanal berikut.",
+    "email": "vinsensiusadrian123@gmail.com",
+    "linkedin": "linkedin.com/in/xm21",
+    "github": "{{isi username github}}",
+    "phone": "+62 858 9014 2340",
+    "location": "Jakarta Timur, Indonesia",
+    "cvHref": "/images/cv/cv-network-infrastructure.pdf",
+    "cvLabel": "Unduh CV (PDF)",
+    "labels": {
+      "email": "Email",
+      "linkedin": "LinkedIn",
+      "github": "GitHub",
+      "phone": "Telepon",
+      "location": "Lokasi"
+    }
+  },
+  "footer": {
+    "text": "© 2026 Vinsensius Adrian Wijaya. Dibangun dengan Next.js."
+  }
+}

@@ -1,0 +1,9 @@
+node_modules
+.next
+out
+.env*
+npm-debug.log*
+.DS_Store
+
+# dokumen kerja pribadi, tidak ikut repo
+assets_ignore/
